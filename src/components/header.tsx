@@ -7,6 +7,7 @@ import { useState, useEffect } from "react";
 const primaryNav = [
   { href: "/kits", label: "Kits" },
   { href: "/calculator", label: "Calculator" },
+  { href: "/guides", label: "Guides" },
   { href: "/learn", label: "Learn" },
 ];
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getDecisionGuide } from "@/content/decision-guide-registry";
 import Link from "next/link";
 import { getKits } from "@/lib/get-kits";
 import { robotsFor } from "@/lib/index-manifest";
@@ -604,9 +605,27 @@ function KitListLayout({
   );
 }
 
+const USE_CASE_GUIDE: Record<string, string> = {
+  rv: "off-grid-solar-kit-for-rv",
+  cabin: "off-grid-solar-kit-for-cabin",
+  shed: "solar-kit-for-shed-or-workshop",
+  emergency: "portable-power-station-for-home-backup",
+  homestead: "off-grid-solar-system-for-homestead",
+  boat: "marine-solar-kit-for-boat",
+};
+
 function CrossLinks({ usecase }: { usecase: string }) {
+  const guide = getDecisionGuide(USE_CASE_GUIDE[usecase] ?? "");
   return (
     <div className="mt-12 pt-6 border-t border-[var(--border)]">
+      {guide && (
+        <p className="mb-6 text-sm text-[var(--text-secondary)]">
+          Full decision guide:{" "}
+          <Link href={`/guides/${guide.slug}`} className="font-medium text-[var(--accent)] hover:underline">
+            {guide.metaTitle} →
+          </Link>
+        </p>
+      )}
       <p className="text-xs font-medium uppercase tracking-wide text-[var(--text-muted)] mb-3">
         Other Use Cases
       </p>

@@ -49,6 +49,7 @@ const config: HubConfig = {
   calculatorPresetUrl:
     "/calculator?v=1&step=1&l=led-light~6~6,mini-fridge~1~24,laptop~1~8,coffee-maker~1~0.5,wifi-router~1~24,box-fan~2~8",
   relatedCategoryHref: "/solar-kits",
+  relatedGuideSlugs: ["complete-2000-3000w-off-grid-solar-kits-priced", "off-grid-solar-kit-for-cabin", "off-grid-solar-system-for-homestead"],
   priceTierIntro:
     "2000W is the breakpoint where 12V starts making life hard — cable runs get thick, controllers overheat, and inverter current exceeds most DC breakers. Step-up buyers usually land at 24V and pay a $500–$1,000 premium over a cheap incomplete kit to get lithium storage and a pure-sine inverter.",
   overviewBullets: [

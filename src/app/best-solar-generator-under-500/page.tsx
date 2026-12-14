@@ -55,6 +55,7 @@ const config: HubConfig = {
   calculatorPresetUrl:
     "/calculator?v=1&step=1&l=led-light~3~4,phone-charger~2~2,cpap~1~8,mini-fridge~1~12",
   relatedCategoryHref: "/portable-power",
+  relatedGuideSlugs: ["will-a-solar-generator-run-a-refrigerator", "solar-power-for-cpap", "portable-power-station-for-home-backup"],
   priceTierIntro:
     "$500 is the sweet spot where LiFePO4 chemistry starts showing up — longer-lasting than older Li-ion packs. Sub-$300 units are fine for outage coverage but have fewer cycles; $400–$500 buys a unit you can run a fridge on daily for a weekend trip.",
   overviewBullets: [

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articles } from "@/content/article-registry";
+import { decisionGuides } from "@/content/decision-guide-registry";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import {
   Breadcrumb,
@@ -83,6 +84,32 @@ export default function LearnIndexPage() {
             <path d="M5 12h14M12 5l7 7-7 7" />
           </svg>
         </Link>
+      </div>
+
+      {/* Decision guides */}
+      <div className="mb-10">
+        <div className="flex items-baseline justify-between gap-3 mb-3">
+          <h2 className="text-sm font-semibold uppercase tracking-wide text-[var(--text-muted)]">
+            Decision guides
+          </h2>
+          <Link href="/guides" className="text-xs font-semibold text-[var(--accent)] hover:underline">
+            All guides →
+          </Link>
+        </div>
+        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
+          {decisionGuides
+            .filter((g) => g.indexable)
+            .map((g) => (
+              <li key={g.slug}>
+                <Link
+                  href={`/guides/${g.slug}`}
+                  className="text-sm text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors"
+                >
+                  {g.metaTitle}
+                </Link>
+              </li>
+            ))}
+        </ul>
       </div>
 
       {/* Article list */}

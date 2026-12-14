@@ -72,6 +72,10 @@ export const INDEXABLE_PATHS: ReadonlySet<string> = new Set([
   "/best-for/shed",
   "/best-for/emergency",
 
+  // /guides: hub for the indexable decision guides (added 2026-12-14; the 12
+  // guides had no inbound link from any indexed page and were never crawled)
+  "/guides",
+
   // /learn: hub + the strongest, genuinely-useful evidence clusters only
   "/learn",
   "/learn/inverters-and-power-conversion",

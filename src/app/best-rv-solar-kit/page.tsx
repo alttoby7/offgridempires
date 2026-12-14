@@ -56,6 +56,7 @@ const config: HubConfig = {
     "/calculator?v=1&step=1&l=led-light~4~5,phone-charger~2~2,laptop~1~4,12v-fan~1~6,mini-fridge~1~24",
   relatedCategoryHref: "/best-for/rv",
   relatedArticleHref: "/learn/portable-power-stations",
+  relatedGuideSlugs: ["off-grid-solar-kit-for-rv", "marine-solar-kit-for-boat", "best-off-grid-solar-generator"],
   priceTierIntro:
     "RV builds split into three rough tiers. Below $500 you're buying coverage for phones and lights; at $1,500 you get daily fridge + laptop headroom; above $3,000 you can run an induction cooktop or AC on battery for hours.",
   overviewBullets: [

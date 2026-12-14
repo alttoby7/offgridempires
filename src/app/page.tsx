@@ -8,6 +8,7 @@ import {
 } from "@/components/json-ld";
 import { getKits, getKitCounts } from "@/lib/get-kits";
 import { getKitsUpdated } from "@/lib/data-meta";
+import { decisionGuides } from "@/content/decision-guide-registry";
 
 export const dynamic = "force-static";
 
@@ -106,6 +107,7 @@ const guideLinks = [
 
 export default function HomePage() {
   const kits = getKits();
+  const indexableGuides = decisionGuides.filter((g) => g.indexable);
   const counts = getKitCounts();
   const total =
     (counts.portable ?? 0) +
@@ -320,6 +322,24 @@ export default function HomePage() {
                 </Link>
               ))}
             </div>
+            <div className="mt-6 flex items-baseline justify-between gap-3">
+              <p className="eyebrow">Decision guides</p>
+              <Link href="/guides" className="text-xs font-semibold text-[var(--accent)] hover:underline">
+                All guides →
+              </Link>
+            </div>
+            <ul className="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2">
+              {indexableGuides.map((g) => (
+                <li key={g.slug}>
+                  <Link
+                    href={`/guides/${g.slug}`}
+                    className="text-sm text-[var(--ink)] hover:text-[var(--accent)] transition-colors underline-offset-4 hover:underline"
+                  >
+                    {g.metaTitle}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

@@ -49,6 +49,7 @@ const config: HubConfig = {
   calculatorPresetUrl:
     "/calculator?v=1&step=1&l=led-light~4~6,wifi-router~1~24,mini-fridge~1~24,laptop~1~6,box-fan~1~6",
   relatedCategoryHref: "/solar-kits",
+  relatedGuideSlugs: ["solar-kit-for-shed-or-workshop", "off-grid-solar-kit-for-cabin", "what-you-need-to-add-to-a-solar-kit-to-run-ac"],
   priceTierIntro:
     "'1000W kit' means different things depending on what's in the box. Some sellers price panels-only at $800; complete kits with battery and inverter start closer to $1,500; high-capacity lithium builds push above $3,000. Real build cost is the only honest comparison.",
   overviewBullets: [

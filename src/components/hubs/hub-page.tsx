@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getDecisionGuide } from "@/content/decision-guide-registry";
 import type { Kit } from "@/lib/demo-data";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import { DataFooter } from "@/components/ui/data-footer";
@@ -62,6 +63,7 @@ export interface HubConfig {
   relatedCategoryHref?: string;
   relatedBrandHref?: string;
   relatedArticleHref?: string;
+  relatedGuideSlugs?: string[]; // /guides/<slug> decision guides to link from Related
   priceTierIntro: string; // 1–2 sentences describing the price tiering
   overviewBullets: string[]; // 3–5 short bullet-facts about the hub topic
 }
@@ -414,6 +416,18 @@ export function HubPage({
               Background article →
             </Link>
           )}
+          {config.relatedGuideSlugs?.map((slug) => {
+            const g = getDecisionGuide(slug);
+            return g ? (
+              <Link
+                key={slug}
+                href={`/guides/${slug}`}
+                className="text-sm font-medium text-[var(--accent)] hover:underline"
+              >
+                {g.metaTitle} →
+              </Link>
+            ) : null;
+          })}
           <Link
             href="/methodology"
             className="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--text-secondary)] hover:underline"

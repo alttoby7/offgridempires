@@ -116,6 +116,7 @@ function buildEntries(): SitemapEntry[] {
   // Secondary tool/aggregate pages — 0.7
   entries.push({ loc: "/compare", changefreq: "weekly", priority: 0.7, lastmod: today });
   entries.push({ loc: "/learn", changefreq: "weekly", priority: 0.7, lastmod: today });
+  entries.push({ loc: "/guides", changefreq: "weekly", priority: 0.8, lastmod: today });
 
   // Trust/static — 0.5
   entries.push({ loc: "/methodology", changefreq: "monthly", priority: 0.5, lastmod: today });
@@ -213,12 +214,19 @@ function buildEntries(): SitemapEntry[] {
   return entries;
 }
 
+// next.config.ts sets trailingSlash: true, so the canonical URL of every page
+// ends in "/". Emitting slashless locs made every sitemap entry a 308 and GSC
+// reported "66 submitted, 0 indexed" (audit 2026-12-12).
+function withTrailingSlash(loc: string): string {
+  return loc.endsWith("/") ? loc : `${loc}/`;
+}
+
 function toXml(entries: SitemapEntry[]): string {
   const urls = entries
     .map(
       (e) =>
         `  <url>
-    <loc>${SITE_URL}${e.loc}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ""}${e.changefreq ? `\n    <changefreq>${e.changefreq}</changefreq>` : ""}${e.priority !== undefined ? `\n    <priority>${e.priority.toFixed(1)}</priority>` : ""}
+    <loc>${SITE_URL}${withTrailingSlash(e.loc)}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ""}${e.changefreq ? `\n    <changefreq>${e.changefreq}</changefreq>` : ""}${e.priority !== undefined ? `\n    <priority>${e.priority.toFixed(1)}</priority>` : ""}
   </url>`
     )
     .join("\n");
