@@ -136,8 +136,8 @@
     {
       "shopify_handle": "renogy-1-2kw-essential-kit",
       "shopify_product_id": "8031758221427",
-      "shopify_variant_id": "43178724556915",
-      "variant_title": "Default Title",
+      "shopify_variant_id": "44799019352179",
+      "variant_title": "10.24kWh Lithium Battery Capacity | 1280W Panel",
       "price_cents": 439999,
       "available": true,
       "sku": "RKIT1200CB-C43D4-A24-US",
@@ -145,7 +145,8 @@
       "kit_asin": "B0145QZYDC",
       "match_confidence": "medium",
       "match_notes": "Cabin Solution 1280W (4x320W panels + 9.6kWh battery + inverter). Amazon kit was 1000W Monocrystalline Solar Cabin Kit. Shopify product is 1280W with newer N-Type 320W panels - likely the successor/evolution of the 1000W cabin kit. Higher wattage but same product line.",
-      "status": "approved"
+      "status": "approved",
+      "remap_note": "Remapped 2026-12-20: Renogy re-created the variant; same SKU RKIT1200CB-C43D4-A24-US (old variant 43178724556915)."
     },
     {
       "shopify_handle": "renogy-2-5kw-essential-plus-kit",

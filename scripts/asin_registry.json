@@ -330,7 +330,9 @@
       "title": "200W Portable Solar Panel for Power Station, Foldable Solar Charger w/ 4 Kickstands, IP65 Waterproof Solar Panel Kit w/DC XT60 Anderson Aviation Output for Outdoor RV Camper Blackout",
       "brand": "GRECELL",
       "category": "solar_panel",
-      "estimated_price": 249.99
+      "estimated_price": 249.99,
+      "status": "retired",
+      "retired_note": "Retired 2026-12-20: Amazon Creators API returned last price 2026-11-23, item dropped from the API entirely since 2026-12-16. Remove status to re-try."
     },
     {
       "asin": "B0DZ6R3LT5",
@@ -361,7 +363,9 @@
       "title": "DOKIO 100W Portable Foldable Solar Panel Kit (19x26in, 5.3lb), with Separate Controller and Dual USB, Monocrystalline Charger for 12V Batteries & Power Stations, RV Camping Trailer Emergency Backup",
       "brand": "DOKIO",
       "category": "solar_panel",
-      "estimated_price": 68.77
+      "estimated_price": 68.77,
+      "status": "retired",
+      "retired_note": "Retired 2026-12-20: Amazon Creators API returned last price 2026-12-14 (intermittent before), item dropped from the API entirely since 2026-12-16; least certain of this batch. Remove status to re-try."
     },
     {
       "asin": "B0DC6TLF9S",
@@ -1065,7 +1069,9 @@
       "slug": "victron-smartsolar-100v-20a",
       "title": "Victron SmartSolar MPPT 100V 20A Charge Controller",
       "brand": "Victron Energy",
-      "category": "charge_controller"
+      "category": "charge_controller",
+      "status": "retired",
+      "retired_note": "Retired 2026-12-20: Amazon Creators API returned no item on every pipeline run in the full 15-day log window (59/59 runs, 2026-12-06..12-20). Remove status to re-try."
     },
     {
       "asin": "B07B36X8LP",
@@ -1093,7 +1099,9 @@
       "slug": "victron-smartsolar-100v-50a",
       "title": "Victron SmartSolar MPPT 100/50 Charge Controller Bluetooth",
       "brand": "Victron Energy",
-      "category": "charge_controller"
+      "category": "charge_controller",
+      "status": "retired",
+      "retired_note": "Retired 2026-12-20: Amazon Creators API returned no offer price since at least 2026-12-06, item dropped from the API entirely since 2026-12-16. Remove status to re-try."
     },
     {
       "asin": "B073ZHRG9K",
@@ -1570,7 +1578,9 @@
       "title": "SUNGOLDPOWER 10000W 48V Solar Inverter, Split Phase Built-in 2 MPPTs, Max 200A Battery Charging, AC Input/Output 120V/240V(settable),Pure Sine Wave Inverter(WiFi and BMS COMM) UL1741 SPH10048P",
       "brand": "SGPWATT",
       "category": "inverter",
-      "estimated_price": 1690.0
+      "estimated_price": 1690.0,
+      "status": "retired",
+      "retired_note": "Retired 2026-12-20: Amazon Creators API returned no item on every pipeline run in the full 15-day log window (59/59 runs, 2026-12-06..12-20). Remove status to re-try."
     },
     {
       "asin": "B0CZDSLM77",
@@ -2021,7 +2031,9 @@
       "slug": "sungoldpower-48v-server-rack-battery",
       "title": "SunGoldPower 48V Server Rack LiFePO4 Battery",
       "brand": "SunGoldPower",
-      "category": "battery"
+      "category": "battery",
+      "status": "retired",
+      "retired_note": "Retired 2026-12-20: Amazon Creators API returned no item on every pipeline run since at least 2026-11-21 (left active then as ambiguous). Remove status to re-try."
     }
   ]
 }

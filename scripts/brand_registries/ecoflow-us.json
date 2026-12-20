@@ -1218,7 +1218,8 @@
       "overlap_tokens": [
         "deltapro"
       ],
-      "status": "approved"
+      "status": "rejected",
+      "rejected_note": "Rejected 2026-12-20: handle 404s; the original DELTA Pro is no longer listed on us.ecoflow.com (search shows only DELTA Pro Ultra / DELTA 3 lines, which are different products)."
     },
     {
       "shopify_handle": "delta-pro-portable-power-station",

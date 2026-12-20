@@ -27,7 +27,8 @@
       "kit_slug": "jackery-1000plus-2x100w",
       "kit_asin": "B0CLHQ66SR",
       "match_confidence": "high",
-      "status": "approved"
+      "status": "rejected",
+      "rejected_note": "Rejected 2026-12-20: handle 404s; jackery.com now sells the HomePower 1000 Plus v2 instead, a different product. Not remapped."
     },
     {
       "shopify_handle": "jackery-solar-generator-1000-plus",
@@ -40,7 +41,8 @@
       "kit_slug": "jackery-1000plus-2528wh-2x100w",
       "kit_asin": "B0D67D57FP",
       "match_confidence": "high",
-      "status": "approved"
+      "status": "rejected",
+      "rejected_note": "Rejected 2026-12-20: handle 404s; jackery.com now sells the HomePower 1000 Plus v2 instead, a different product. Not remapped."
     },
     {
       "shopify_handle": "solar-generator-2000-plus",

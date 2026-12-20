@@ -3499,7 +3499,8 @@
         "chemistry": "LiFePO4"
       },
       "spec_confidence": "high",
-      "status": "approved"
+      "status": "rejected",
+      "rejected_note": "Rejected 2026-12-20: Shop Solar removed the EG4 LL-S battery option from this EDGE kit; live variants are RENON XCELLENT PLUS, EG4 INDOOR WALLMOUNT and RENON XTREME LV only. Not remapped (different battery and capacity)."
     },
     {
       "shopify_handle": "edge-max",
@@ -3595,7 +3596,8 @@
         "chemistry": "LiFePO4"
       },
       "spec_confidence": "high",
-      "status": "approved"
+      "status": "rejected",
+      "rejected_note": "Rejected 2026-12-20: Shop Solar removed the EG4 LL-S battery option from this EDGE kit; live variants are RENON XCELLENT PLUS, EG4 INDOOR WALLMOUNT and RENON XTREME LV only. Not remapped (different battery and capacity)."
     },
     {
       "shopify_handle": "edge-plus",
@@ -3691,7 +3693,8 @@
         "chemistry": "LiFePO4"
       },
       "spec_confidence": "high",
-      "status": "approved"
+      "status": "rejected",
+      "rejected_note": "Rejected 2026-12-20: Shop Solar removed the EG4 LL-S battery option from this EDGE kit; live variants are RENON XCELLENT PLUS, EG4 INDOOR WALLMOUNT and RENON XTREME LV only. Not remapped (different battery and capacity)."
     },
     {
       "shopify_handle": "edge-pro",
