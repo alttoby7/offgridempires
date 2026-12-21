@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { robotsFor } from "@/lib/index-manifest";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import {
   SectionHeading,
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     "Get in touch with OffGridEmpire for data corrections, brand partnerships, or bug reports.",
   alternates: { canonical: "/contact" },
+  ...robotsFor("/contact"),
   openGraph: {
     title: "Contact",
     description:

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { robotsFor } from "@/lib/index-manifest";
 import Link from "next/link";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
   description:
     "OffGridEmpire privacy policy. What data we collect and how we use it.",
   alternates: { canonical: "/privacy" },
+  ...robotsFor("/privacy"),
   openGraph: {
     title: "Privacy Policy",
     description: "What data we collect and how we use it.",

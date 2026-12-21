@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { robotsFor } from "@/lib/index-manifest";
 import Link from "next/link";
 import { Suspense } from "react";
 import { getKitsByType } from "@/lib/get-kits";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     "Compare DIY solar panel kits from Renogy, Eco-Worthy, WindyNation, and more. See what's included, what's missing, and the real cost to build a working system.",
   alternates: { canonical: "/solar-kits" },
+  ...robotsFor("/solar-kits"),
   openGraph: {
     title: "DIY Solar Panel Kits Compared by Real Build Cost",
     description:

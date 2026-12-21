@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { robotsFor } from "@/lib/index-manifest";
 import Link from "next/link";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
   description:
     "How OffGridEmpire earns revenue through affiliate partnerships. Full transparency on our relationships with Amazon, Renogy, EcoFlow, Bluetti, and other solar brands.",
   alternates: { canonical: "/affiliate-disclosure" },
+  ...robotsFor("/affiliate-disclosure"),
   openGraph: {
     title: "Affiliate Disclosure",
     description:

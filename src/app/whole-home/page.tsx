@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { robotsFor } from "@/lib/index-manifest";
 import Link from "next/link";
 import { Suspense } from "react";
 import { getKitsByType } from "@/lib/get-kits";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     "Compare complete 5kW–60kW+ off-grid solar systems. See real build costs, component breakdowns, and what you need for professional installation.",
   alternates: { canonical: "/whole-home" },
+  ...robotsFor("/whole-home"),
   openGraph: {
     title: "Whole-Home Off-Grid Solar Systems Compared",
     description:
