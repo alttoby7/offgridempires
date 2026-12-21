@@ -13,6 +13,28 @@ import { isIndexablePath } from "../src/lib/index-manifest";
 const SITE_URL = "https://offgridempire.com";
 const today = new Date().toISOString().split("T")[0];
 
+// Static pages: lastmod = the git commit date of the route's page.tsx. Writing
+// "today" on every build made lastmod meaningless to Google (audit 2026-12-12).
+// In a shallow CI checkout (actions/checkout default depth 1) git history is
+// absent, so the entry simply omits lastmod rather than lying.
+import { execSync } from "child_process";
+const repoIsShallow = (() => {
+  try {
+    return execSync("git rev-parse --is-shallow-repository", { stdio: ["ignore", "pipe", "ignore"] })
+      .toString().trim() === "true";
+  } catch { return true; }
+})();
+function staticLastmod(loc: string): string | undefined {
+  if (repoIsShallow) return undefined;
+  const rel = loc === "/" ? "src/app/page.tsx" : `src/app${loc.replace(/\/$/, "")}/page.tsx`;
+  if (!fs.existsSync(path.join(__dirname, "..", rel))) return undefined;
+  try {
+    const out = execSync(`git log -1 --format=%cs -- "${rel}"`, { stdio: ["ignore", "pipe", "ignore"] })
+      .toString().trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(out) ? out : undefined;
+  } catch { return undefined; }
+}
+
 interface SitemapEntry {
   loc: string;
   lastmod?: string;
@@ -73,21 +95,21 @@ function buildEntries(): SitemapEntry[] {
   const entries: SitemapEntry[] = [];
 
   // Homepage — singular priority 1.0
-  entries.push({ loc: "/", changefreq: "daily", priority: 1.0, lastmod: today });
+  entries.push({ loc: "/", changefreq: "daily", priority: 1.0, lastmod: staticLastmod("/") });
 
   // Hubs — 0.9
-  entries.push({ loc: "/kits", changefreq: "daily", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/calculator", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/portable-power", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/whole-home", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/solar-kits", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/products", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/tools/shed-solar-calculator", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/tools/battery-sizing-calculator", changefreq: "weekly", priority: 0.9, lastmod: today });
+  entries.push({ loc: "/kits", changefreq: "daily", priority: 0.9, lastmod: staticLastmod("/kits") });
+  entries.push({ loc: "/calculator", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/calculator") });
+  entries.push({ loc: "/portable-power", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/portable-power") });
+  entries.push({ loc: "/whole-home", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/whole-home") });
+  entries.push({ loc: "/solar-kits", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/solar-kits") });
+  entries.push({ loc: "/products", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/products") });
+  entries.push({ loc: "/tools/shed-solar-calculator", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/tools/shed-solar-calculator") });
+  entries.push({ loc: "/tools/battery-sizing-calculator", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/tools/battery-sizing-calculator") });
 
   // Weekly price-drops index — refreshed every 6h via pipeline
-  entries.push({ loc: "/this-week", changefreq: "daily", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/this-week/archive", changefreq: "weekly", priority: 0.7, lastmod: today });
+  entries.push({ loc: "/this-week", changefreq: "daily", priority: 0.9, lastmod: staticLastmod("/this-week") });
+  entries.push({ loc: "/this-week/archive", changefreq: "weekly", priority: 0.7, lastmod: staticLastmod("/this-week/archive") });
 
   // Per-issue archive snapshots
   try {
@@ -108,28 +130,28 @@ function buildEntries(): SitemapEntry[] {
   }
 
   // Demand-matched hubs (ranked tables, cohort value calls) — 0.9
-  entries.push({ loc: "/best-rv-solar-kit", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/1000-watt-solar-kit", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/2000-watt-solar-kit", changefreq: "weekly", priority: 0.9, lastmod: today });
-  entries.push({ loc: "/best-solar-generator-under-500", changefreq: "weekly", priority: 0.9, lastmod: today });
+  entries.push({ loc: "/best-rv-solar-kit", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/best-rv-solar-kit") });
+  entries.push({ loc: "/1000-watt-solar-kit", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/1000-watt-solar-kit") });
+  entries.push({ loc: "/2000-watt-solar-kit", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/2000-watt-solar-kit") });
+  entries.push({ loc: "/best-solar-generator-under-500", changefreq: "weekly", priority: 0.9, lastmod: staticLastmod("/best-solar-generator-under-500") });
 
   // Secondary tool/aggregate pages — 0.7
-  entries.push({ loc: "/compare", changefreq: "weekly", priority: 0.7, lastmod: today });
-  entries.push({ loc: "/learn", changefreq: "weekly", priority: 0.7, lastmod: today });
-  entries.push({ loc: "/guides", changefreq: "weekly", priority: 0.8, lastmod: today });
+  entries.push({ loc: "/compare", changefreq: "weekly", priority: 0.7, lastmod: staticLastmod("/compare") });
+  entries.push({ loc: "/learn", changefreq: "weekly", priority: 0.7, lastmod: staticLastmod("/learn") });
+  entries.push({ loc: "/guides", changefreq: "weekly", priority: 0.8, lastmod: staticLastmod("/guides") });
 
   // Trust/static — 0.5
-  entries.push({ loc: "/methodology", changefreq: "monthly", priority: 0.5, lastmod: today });
-  entries.push({ loc: "/how-real-build-cost-is-calculated", changefreq: "monthly", priority: 0.7, lastmod: today });
-  entries.push({ loc: "/data-sources", changefreq: "monthly", priority: 0.5, lastmod: today });
-  entries.push({ loc: "/editorial-policy", changefreq: "monthly", priority: 0.5, lastmod: today });
-  entries.push({ loc: "/reports", changefreq: "monthly", priority: 0.6, lastmod: today });
-  entries.push({ loc: "/reports/state-of-off-grid-solar-pricing-2026", changefreq: "monthly", priority: 0.8, lastmod: today });
-  entries.push({ loc: "/about", changefreq: "monthly", priority: 0.5, lastmod: today });
-  entries.push({ loc: "/contact", changefreq: "monthly", priority: 0.4, lastmod: today });
-  entries.push({ loc: "/affiliate-disclosure", changefreq: "monthly", priority: 0.4, lastmod: today });
-  entries.push({ loc: "/privacy", changefreq: "monthly", priority: 0.3, lastmod: today });
-  entries.push({ loc: "/terms", changefreq: "monthly", priority: 0.3, lastmod: today });
+  entries.push({ loc: "/methodology", changefreq: "monthly", priority: 0.5, lastmod: staticLastmod("/methodology") });
+  entries.push({ loc: "/how-real-build-cost-is-calculated", changefreq: "monthly", priority: 0.7, lastmod: staticLastmod("/how-real-build-cost-is-calculated") });
+  entries.push({ loc: "/data-sources", changefreq: "monthly", priority: 0.5, lastmod: staticLastmod("/data-sources") });
+  entries.push({ loc: "/editorial-policy", changefreq: "monthly", priority: 0.5, lastmod: staticLastmod("/editorial-policy") });
+  entries.push({ loc: "/reports", changefreq: "monthly", priority: 0.6, lastmod: staticLastmod("/reports") });
+  entries.push({ loc: "/reports/state-of-off-grid-solar-pricing-2026", changefreq: "monthly", priority: 0.8, lastmod: staticLastmod("/reports/state-of-off-grid-solar-pricing-2026") });
+  entries.push({ loc: "/about", changefreq: "monthly", priority: 0.5, lastmod: staticLastmod("/about") });
+  entries.push({ loc: "/contact", changefreq: "monthly", priority: 0.4, lastmod: staticLastmod("/contact") });
+  entries.push({ loc: "/affiliate-disclosure", changefreq: "monthly", priority: 0.4, lastmod: staticLastmod("/affiliate-disclosure") });
+  entries.push({ loc: "/privacy", changefreq: "monthly", priority: 0.3, lastmod: staticLastmod("/privacy") });
+  entries.push({ loc: "/terms", changefreq: "monthly", priority: 0.3, lastmod: staticLastmod("/terms") });
 
   // Kits + brands
   const kits = loadKits();
@@ -198,7 +220,7 @@ function buildEntries(): SitemapEntry[] {
       lastmod: article.publishedAt || today,
     });
   }
-  entries.push({ loc: "/learn/watts-to-kilowatts", changefreq: "weekly", priority: 0.7, lastmod: today });
+  entries.push({ loc: "/learn/watts-to-kilowatts", changefreq: "weekly", priority: 0.7, lastmod: staticLastmod("/learn/watts-to-kilowatts") });
 
   // Decision guides — only the human-approved (indexable) ones survive the
   // isIndexablePath filter below; noindex drafts render but stay out of sitemap.

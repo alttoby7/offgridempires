@@ -1,9 +1,9 @@
 {
   "ceiling": 90,
   "counts": {
-    "total": 70,
+    "total": 67,
     "static": 29,
-    "kits": 29,
+    "kits": 26,
     "guides": 12
   },
   "static": [
@@ -38,24 +38,21 @@
     "/tools/shed-solar-calculator"
   ],
   "kits": [
+    "/kits/anker-600w-anker-solix-c1000-gen-2-main-unit-only",
     "/kits/bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only",
     "/kits/bluetti-200w-ac50p",
     "/kits/core-7kw-core-plus-2-x-100ah-24v-lfp-battery-5kwh",
     "/kits/eco-worthy-200w-complete",
     "/kits/eco-worthy-400w-ultra-280ah",
     "/kits/ecoflow-2400w-max-delta-max-unit-only",
-    "/kits/ecoflow-delta-pro-400w",
     "/kits/ecoflow-delta2max-400w",
-    "/kits/ecoflow-river2pro-160w",
     "/kits/edge-23.8kw-complete-solar-eg4-indoor-wallmount-64-kwh",
     "/kits/edge-31.7kw-complete-solar-eg4-indoor-wallmount-96-kwh",
     "/kits/elite-15.8kw-elite-max-renon-xc-plus-32kwh-code-compliant-premi",
     "/kits/elite-21.1kw-elite-pro-renon-xc-plus-32kwh-code-compliant-premi",
     "/kits/elite-7.92kw-elite-plus-pytes-v5-20-48kwh-code-compliant-premium",
     "/kits/hysolis-3000w-hysolis-mps-mps-3k-unit-only",
-    "/kits/jackery-1000plus-2x100w",
     "/kits/jackery-1000v2-200w-panel",
-    "/kits/jackery-1500-4x100w",
     "/kits/new-use-energy-400w-nue-suncase-suncase-605-main-unit-only",
     "/kits/new-use-energy-5.12kw-nue-suncase-suncase-3651-main-unit-only",
     "/kits/prime-10.6kw-prime-pro-eg4-wallmount-indoors-28-6kwh-budget-fri",
@@ -65,7 +62,7 @@
     "/kits/select-15.84kw-select-pro-eg4-wallmount-indoor-28-6kwh-budget-frie",
     "/kits/summit-26.4kw-summit-plus-i-ll-handle-my-own-racking",
     "/kits/summit-35.2kw-summit-max-renon-e-cube-61kwh-i-ll-handle-my-own-ra",
-    "/kits/summit-35.2kw-summit-pro-renon-e-cube-61kwh-i-ll-handle-my-own-ra",
+    "/kits/summit-35.2kw-summit-pro-sol-ark-l3-60kwh-i-ll-handle-my-own-rack",
     "/kits/windynation-400w-kit-inverter-300ah"
   ],
   "guides": [
