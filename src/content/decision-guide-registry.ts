@@ -39,10 +39,10 @@ export const decisionGuides: DecisionGuideMeta[] = [
     cohortShortlistCount: 78,
     picks: [
       {
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         label: "Best value",
         rationale:
-          "The literal answer to the question. The 2,400W pure-sine inverter clears a fridge's ~1,200–1,800W startup surge with margin, the 2,048Wh battery runs a typical 150W-cycling fridge roughly 24–36 hours with no sun, and at {p1.listedPrice} it's the lowest-priced complete, panel-included pick that clears the surge bar — nothing left to buy. The #2 pick stores more per dollar, but if you want a covered fridge at the lowest sticker price, start here.",
+          "The literal answer to the question. The 2,400W pure-sine inverter clears a fridge's ~1,200–1,800W startup surge with margin, the 2,048Wh battery runs a typical 150W-cycling fridge roughly 24–36 hours with no sun, and the {p1.listedPrice} price includes two folding 200W panels to recharge it. If the job is one fridge and you don't already own solar, start here.",
         cta: true,
       },
       {
@@ -135,7 +135,6 @@ Need the next size up, or want to compare side by side? See the [2,000W solar ki
       },
     ],
     claims: [
-      { pick: "p1", metric: "listedPrice", direction: "lowest", among: ["p1", "p2", "p5"], note: "#1 lowest-priced complete, panel-included pick" },
       { pick: "p2", metric: "costPerWh", direction: "lowest", note: "#2 most autonomy per dollar (lowest $/Wh)" },
       { pick: "p2", metric: "storageWh", direction: "highest", note: "#2 most storage (5,120Wh)" },
       { pick: "p2", metric: "inverterWatts", direction: "highest", note: "#2 autonomy pick at 5,000W" },
@@ -467,10 +466,10 @@ We flag exactly which line items each kit includes versus omits from its own BOM
         cta: true,
       },
       {
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         label: "Best plug-and-play value",
         rationale:
-          "The value anchor: at {p2.costPerWh} it's the lowest cost-per-Wh in the excellent, complete cohort. The 2,400W pure-sine inverter clears a microwave's startup draw in bursts, and the 2,048Wh LiFePO4 battery carries a full boondock day of 12V loads. It ships complete — missing-parts cost is {p2.missingCost} — so you trade permanent integration for plug-in simplicity. Price sits in fair territory; it has discounted hard before, so watch for a drop.",
+          "The value anchor: at {p2.costPerWh} it has the lowest cost-per-Wh of the picks here that include panels. The 2,400W pure-sine inverter clears a microwave's startup draw in bursts, and the 2,048Wh LiFePO4 battery carries a full boondock day of 12V loads. It ships complete, with two folding 200W panels in the bundle and {p2.missingCost} in missing parts, so you trade permanent integration for plug-in simplicity.",
       },
       {
         kitSlug: "bluetti-500w-ac180p-double-kit-2-x-200w-rigid-panels",
@@ -519,7 +518,7 @@ See how we derive these verdicts in our [methodology](/methodology).`,
         body: `The podium leads with the **hardwired** pick (true off-grid coach power) and then ranks the **plug-and-play** stations. They're different buyers, so the table says so out loud:
 
 - **#1 Renogy 400W** — the only complete hardwired LiFePO4 kit in the cohort. Buy this if you want power permanently wired into the coach.
-- **#2 EcoFlow Delta 2 Max** — lowest cost-per-Wh of the complete picks ({p2.costPerWh}). The plug-and-play value anchor.
+- **#2 EcoFlow DELTA 3 Max + 2×200W panels** — lowest cost-per-Wh of the complete picks ({p2.costPerWh}). The plug-and-play value anchor.
 - **#3 Bluetti AC180P double-kit** — mid-coach, extra panel wattage for shaded parking.
 - **#4 Anker C1000** — cheapest door in; flagged panel-included (600W) in our data, but confirm the array on the listing before you buy.
 - **#5 Anker C2000** — most inverter headroom of the plug-and-play picks for a bigger coach.
@@ -618,10 +617,10 @@ Budget roughly **[[const:$250–$600]]** of integration parts on top of a hardwi
           "The step-up when a shop fridge or longer tool sessions are in play. At {p2.costPerWh} — below the Anker's {p1.costPerWh} — it packs 1,440Wh of LiFePO4, about 40% more battery, behind an 1,800W pure-sine inverter, all for {p2.listedPrice} with no hidden parts. Buy this if your shed has a beer fridge cycling 24/7 or you run power tools for hours, not minutes.",
       },
       {
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         label: "Workshop-grade inverter",
         rationale:
-          "The pick when the \"workshop\" half of the question is real. The 2,400W pure-sine inverter gives the surge headroom a table saw or a pancake compressor needs, the 2,048Wh battery covers a full shop session, and at {p3.costPerWh} it's strong value for a workshop-grade inverter. {p3.listedPrice} today sits within ~{p3.pctAboveLow} of its 6-month low — a fair price to lock in.",
+          "The pick when the \"workshop\" half of the question is real. The 2,400W pure-sine inverter gives the surge headroom a table saw or a pancake compressor needs, the 2,048Wh battery covers a full shop session, and the {p3.listedPrice} price includes two folding 200W panels to refill it between visits.",
       },
       {
         kitSlug: "eco-worthy-200w-complete",
@@ -655,7 +654,7 @@ Two loads change everything: an **air compressor** (it spikes on every restart) 
         heading: "The verdict: two loads will break a cheap kit",
         body: `Before you buy, the verdict block below fires on the two loads that decide whether a budget kit survives a workshop:
 
-- **Air compressor (the blocker).** A 1,500W compressor spikes **past 3,000W** on restart and stalls small inverters mid-cut. That's why this shortlist floors the inverter at 2,000W (the Anker) and pushes 2,400W (the EcoFlow) for true shop use. A [[const:$300]] pancake compressor needs the DELTA 2 Max tier, not the entry unit.
+- **Air compressor (the blocker).** A 1,500W compressor spikes **past 3,000W** on restart and stalls small inverters mid-cut. That's why this shortlist floors the inverter at 2,000W (the Anker) and pushes 2,400W (the EcoFlow) for true shop use. A [[const:$300]] pancake compressor needs the DELTA 3 Max tier, not the entry unit.
 - **Electric heat (don't size for it).** Resistance heat is the number-one way off-grid systems get blown out. A shop heater can exceed every other load combined — heat with propane and keep an electric heater as spot backup, never a sized load.
 
 A shop fridge is a milder version of the same lesson: pure-sine only, and size for the 24/7 cycling, not the nameplate. For the inverter detail, see [inverters and power conversion](/learn/inverters-and-power-conversion).`,
@@ -666,7 +665,7 @@ A shop fridge is a milder version of the same lesson: pure-sine only, and size f
 
 - **#1 Anker SOLIX C1000 — {p1.listedPrice}.** Cheapest complete, surge-ready floor. 2,000W inverter, 1,024Wh, {p1.missingCost} hidden.
 - **#2 Bluetti AC180P — {p2.listedPrice}.** {p2.costPerWh}, 1,440Wh — the storage step-up for a shop fridge.
-- **#3 EcoFlow DELTA 2 Max — {p3.listedPrice}.** 2,400W inverter, {p3.costPerWh} — the workshop-grade pick.
+- **#3 EcoFlow DELTA 3 Max + 2×200W panels — {p3.listedPrice}.** 2,400W inverter, {p3.costPerWh} — the workshop-grade pick.
 - **#4 Eco-Worthy 200W Complete — {p4.listedPrice} sticker / {p4.trueCost} real.** The DIY budget entry; read the receipt below.
 - **#5 Bluetti RV5 Power Hub — {p5.listedPrice}.** 5,120Wh at {p5.costPerWh} behind a 5,000W inverter — the all-day ceiling.
 
@@ -695,7 +694,7 @@ See exactly [how real build cost is calculated](/how-real-build-cost-is-calculat
       {
         question: "Can a compact solar kit run shop tools?",
         answer:
-          "Yes, within limits. The {p1.listedPrice} Anker SOLIX C1000 has a 2,000W pure-sine inverter that runs a drill, a circular saw, lights, and a laptop. What it won't do is a 1,500W air compressor, which spikes past 3,000W on restart — for that step up to a 2,400W kit like the EcoFlow DELTA 2 Max or add a soft-start.",
+          "Yes, within limits. The {p1.listedPrice} Anker SOLIX C1000 has a 2,000W pure-sine inverter that runs a drill, a circular saw, lights, and a laptop. What it won't do is a 1,500W air compressor, which spikes past 3,000W on restart — for that step up to a 2,400W kit like the EcoFlow DELTA 3 Max or add a soft-start.",
       },
       {
         question: "Why is the \"kit\" more expensive than the advertised price?",
@@ -872,7 +871,7 @@ None of that is a price-hiding trick — it's the difference between "rides out 
     intent:
       "transactional / recurring-medical — portable power for a CPAP off-grid (how many nights of runtime)",
     answer:
-      "A CPAP is not a watts problem — the machine pulls only ~30–60W, well under any of these inverters. It is a RUNTIME problem: how many nights you can sleep through before the battery is flat. Budget ~400–500Wh a night with the heated humidifier on (it roughly doubles the draw) or ~250Wh with it off, then divide your battery's watt-hours by that. We filtered 81 LiFePO4 power stations with real storage down to the 38 rated for emergency use, and ranked the 5 with the best runtime-per-dollar — plus the one trick (run it on 12V DC, drop the humidifier) that turns two nights into three.",
+      "A CPAP is not a watts problem — the machine pulls only ~30–60W, well under any of these inverters. It is a RUNTIME problem: how many nights you can sleep through before the battery is flat. Budget ~400–500Wh a night with the heated humidifier on (it roughly doubles the draw) or ~250Wh with it off, then divide your battery's watt-hours by that. We filtered 81 LiFePO4 power stations with real storage and ranked 5 by runtime and price — plus the one trick (run it on 12V DC, drop the humidifier) that turns two nights into three.",
     loadIds: ["cpap"],
     assumptions: {
       sunHoursPerDay: 4.5,
@@ -902,10 +901,10 @@ None of that is a price-hiding trick — it's the difference between "rides out 
           "The longest runtime in the group: {p2.storageWh} rides roughly eight humidified nights, and it ships with two 200W panels so a sunny afternoon tops it back up during a multi-day outage. At {p2.costPerWh} it prices within a cent per watt-hour of the top pick, so the bundled solar and the biggest bank are what make it the choice when a single cloudy stretch can't be allowed to interrupt therapy.",
       },
       {
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         label: "Cheapest way in (solar included)",
         rationale:
-          "At {p3.listedPrice} this is the lowest entry price here and it still ships with a 400W panel. {p3.storageWh} covers about four humidified nights — or six-plus with the humidifier off — enough for weekend trips and short outages. If you don't need a week of autonomy, don't pay for it; start here.",
+          "At {p3.listedPrice} this is the lowest entry price here and it still ships with two folding 200W panels. {p3.storageWh} covers about four humidified nights — or six-plus with the humidifier off — enough for weekend trips and short outages. If you don't need a week of autonomy, don't pay for it; start here.",
       },
       {
         kitSlug: "ecoflow-delta-pro-400w",
@@ -941,7 +940,7 @@ The fix, verbatim from the engine: **power it from 12V DC where possible, turn o
       },
       {
         heading: "The 5 that win, ranked by runtime per dollar",
-        body: `All five are **LiFePO4 and pure sine** — non-negotiable for the sensitive electronics in a CPAP — and every one is rated for emergency use in our data. The podium ranks by **nights of runtime against price**: the {p1.costPerWh} value pick leads, the {p2.storageWh} Jackery carries the most nights, and the {p3.listedPrice} EcoFlow is the cheapest way in. The single buy link sits on the highest-ranked pick that is in stock. Each kit name links to its full audit with the real build cost and 6-month price history.
+        body: `All five are **LiFePO4 and pure sine** — non-negotiable for the sensitive electronics in a CPAP. The podium ranks by **nights of runtime against price**: the {p1.costPerWh} value pick leads, the {p2.storageWh} Jackery carries the most nights, and the {p3.listedPrice} EcoFlow is the cheapest way in. The single buy link sits on the highest-ranked pick that is in stock. Each kit name links to its full audit with the real build cost and 6-month price history.
 
 Be honest about how many nights you actually need: a weekend camper is over-served by a week of autonomy, and a homebound medical user shouldn't skimp on it. Compare any of these [head-to-head](/compare), or browse the full [portable power](/portable-power) pool.`,
       },
@@ -956,7 +955,7 @@ Re-check your exact runtime with the [load calculator](/calculator) after you se
       },
     ],
     whyWon: [
-      "Every pick is pure-sine LiFePO4 rated for emergency use, and each clears at least four humidified nights of CPAP runtime on a full charge — the metric that actually matters for medical backup.",
+      "Every pick is pure-sine LiFePO4, and each clears at least four humidified nights of CPAP runtime on a full charge — the metric that actually matters for medical backup.",
       "Three of the five (both F3000 kits and the DELTA Pro) offer a 12V DC output, so a DC-compatible CPAP runs without inverter conversion loss — real watt-hours saved, straight from the verdict engine's fix.",
       "Runtime, price, and 6-month price history are all pulled from live data — not a single-brand blog quoting its own spec sheet.",
     ],
@@ -1159,10 +1158,10 @@ Re-run your exact numbers in the [calculator](/calculator) with your real pump, 
     cohortShortlistCount: 79,
     picks: [
       {
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         label: "Best all-round for a cruiser",
         rationale:
-          "The balanced pick for coastal cruising: {p1.storageWh} rides a night of fridge-plus-Starlink with margin, and the bundled 400W panel refills it on a sunny afternoon at anchor. At {p1.costPerWh} it's honest value, and the flat form factor stows in a lazarette without a marine-electrician install. For most weekend-to-coastal boats, this is the one.",
+          "The balanced pick for coastal cruising: {p1.storageWh} rides a night of fridge-plus-Starlink, and the two bundled 200W panels fold away under way and help refill it at anchor. It's {p1.costPerWh} with the panels included, and there's no hardwired install. For most weekend-to-coastal boats, this is the one.",
         cta: true,
       },
       {
@@ -1294,10 +1293,10 @@ Re-check your overnight numbers in the [calculator](/calculator) with your real 
     cohortShortlistCount: 18,
     picks: [
       {
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         label: "Best off-grid-ready value (panel included)",
         rationale:
-          "Actually complete out of the box: {p1.storageWh} plus a bundled 400W panel at {p1.listedPrice}, {p1.costPerWh}. No headline asterisk — the price you see is the price that runs off-grid and recharges by day. For most people buying a 2–3kW kit to actually leave the grid, this is the honest pick.",
+          "Actually complete out of the box: {p1.storageWh} plus two folding 200W panels at {p1.listedPrice}, {p1.costPerWh}. It's the same DELTA 3 Max as the bare #5 below, with the solar added. No headline asterisk — the price you see is the price that runs off-grid and recharges by day. For most people buying a 2–3kW kit to actually leave the grid, this is the honest pick.",
         cta: true,
       },
       {
@@ -1439,7 +1438,7 @@ Re-check your exact solar and runtime in the [calculator](/calculator), and see 
           "{p2.storageWh} — the most storage in this shortlist — on a {p2.inverterWatts} inverter, so it swallows a larger window unit's surge and keeps it running longer before the sun comes back. At {p2.costPerWh}, bundled with a 400W panel, it's the pick when the AC is the load you care about most.",
       },
       {
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         label: "Cheapest that runs a small window unit",
         rationale:
           "At {p3.listedPrice} — the lowest here — {p3.storageWh} and a {p3.inverterWatts} inverter run a 5,000–6,000 BTU window unit, especially with a soft-start fitted. Runtime is shorter than the bigger banks, but for a single small room or a nap-time cool-down it's the cheapest honest way in.",
@@ -1575,11 +1574,11 @@ If your inverter is **modified sine**, fix that first — no amount of battery m
     segments: [
       {
         label: "Best for a refrigerator",
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         sourceGuideSlug: "will-a-solar-generator-run-a-refrigerator",
         audience: "Keeping a fridge or freezer cold in an outage",
         thesis:
-          "Clears a compressor's startup surge and ships with a panel to recharge it — the best price-per-watt-hour of the units that actually run a fridge.",
+          "Clears a compressor's startup surge and ships with two folding 200W panels to recharge it, so it keeps a fridge running after the first day.",
         failureMode: "Cheap units that stall on the 3× compressor inrush, or arrive with no way to recharge.",
       },
       {
@@ -1611,11 +1610,11 @@ If your inverter is **modified sine**, fix that first — no amount of battery m
       },
       {
         label: "Best for a boat",
-        kitSlug: "ecoflow-delta2max-400w",
+        kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
         sourceGuideSlug: "marine-solar-kit-for-boat",
         audience: "A boat's fridge and Starlink at anchor",
         thesis:
-          "Enough overnight storage for a boat's 24/7 loads plus a bundled panel to refill by day, in a flat form factor that stows aboard.",
+          "Enough overnight storage for a boat's 24/7 loads plus two folding panels that refill it by day and stow when you're under way.",
         failureMode: "Sizing for peak watts instead of the overnight fridge-plus-Starlink drain.",
       },
       {
