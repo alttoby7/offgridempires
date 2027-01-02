@@ -116137,32 +116137,25 @@
     "listedPrice": 1299,
     "missingCost": 0,
     "trueCost": 1299,
-    "panelWatts": 1800,
-    "storageWh": 5120,
+    "panelWatts": 0,
+    "storageWh": 0,
     "inverterWatts": 5000,
     "voltage": 48,
     "chemistry": "LiFePO4",
-    "costPerWh": "$0.25",
-    "costPerW": "$0.72",
-    "useCases": [
-      "rv",
-      "cabin",
-      "shed",
-      "emergency",
-      "homestead",
-      "boat"
-    ],
+    "costPerWh": "N/A",
+    "costPerW": "N/A",
+    "useCases": [],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "excellent",
-      "shed": "excellent",
-      "emergency": "excellent",
-      "homestead": "good",
-      "boat": "excellent"
+      "rv": "poor",
+      "cabin": "poor",
+      "shed": "poor",
+      "emergency": "poor",
+      "homestead": "poor",
+      "boat": "poor"
     },
     "included": {
-      "panels": true,
-      "battery": true,
+      "panels": false,
+      "battery": false,
       "inverter": true,
       "controller": true,
       "mounting": true,
@@ -116174,20 +116167,20 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-rv5-power-hub-modular-rv-solar-system?variant=44734427332748",
     "inStock": true,
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "1800.00W Solar Array",
-        "specs": "1800.00W Solar Array — 1800.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
         "role": "Battery",
-        "isIncluded": true,
-        "name": "5120.00Wh LiFePO4 Battery",
-        "specs": "5120.00Wh LiFePO4 Battery — 5120.00Wh usable capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -208595,31 +208588,30 @@
     "listedPrice": 2799,
     "missingCost": 0,
     "trueCost": 2799,
-    "panelWatts": 1800,
+    "panelWatts": 0,
     "storageWh": 5120,
     "inverterWatts": 5000,
     "voltage": 12,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.55",
-    "costPerW": "$1.55",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
       "cabin",
       "shed",
       "emergency",
-      "homestead",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "excellent",
-      "shed": "excellent",
-      "emergency": "excellent",
-      "homestead": "good",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "good",
+      "shed": "good",
+      "emergency": "good",
+      "homestead": "fair",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -208636,9 +208628,9 @@
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "1800W Solar Array",
-        "specs": "1800W Solar Array — 1800W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -230697,31 +230689,30 @@
     "listedPrice": 3699,
     "missingCost": 0,
     "trueCost": 3699,
-    "panelWatts": 1800,
+    "panelWatts": 0,
     "storageWh": 5120,
     "inverterWatts": 5000,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.72",
-    "costPerW": "$2.06",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
       "cabin",
       "shed",
       "emergency",
-      "homestead",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "excellent",
-      "shed": "excellent",
-      "emergency": "excellent",
-      "homestead": "good",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "good",
+      "shed": "good",
+      "emergency": "good",
+      "homestead": "fair",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -230738,9 +230729,9 @@
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "1800.00W Solar Array",
-        "specs": "1800.00W Solar Array — 1800.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {

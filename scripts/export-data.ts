@@ -19,11 +19,12 @@ if (!process.env.OFFGRID_DATABASE_URL) {
 }
 
 import { getKitsForListingWithHistory, getPriceHistoryBySeries } from "../src/lib/db/queries";
+import { applySpecCorrections } from "../src/lib/spec-corrections";
 
 async function main() {
   console.log("Exporting kit data from database...");
 
-  const kits = await getKitsForListingWithHistory("rv-weekend");
+  const kits = applySpecCorrections(await getKitsForListingWithHistory("rv-weekend"));
   console.log(`  Found ${kits.length} kits`);
 
   const outDir = path.join(__dirname, "../src/lib/data");

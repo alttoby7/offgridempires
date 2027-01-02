@@ -46,10 +46,10 @@ export const decisionGuides: DecisionGuideMeta[] = [
         cta: true,
       },
       {
-        kitSlug: "bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only",
-        label: "Most autonomy per dollar",
+        kitSlug: "core-7kw-core-plus-2-x-100ah-24v-lfp-battery-5kwh",
+        label: "Most runtime, panels included",
         rationale:
-          "Wins on runtime per dollar — {p2.costPerWh}, 5,120Wh of storage, and 1,800W of panels to refill it. This is the pick for \"fridge plus a freezer plus a couple of cloudy days.\" Its 5,000W inverter is overkill-safe for any fridge surge you'll throw at it.",
+          "The pick for a fridge plus a freezer plus a couple of cloudy days: {p2.storageWh} of LiFePO4, a {p2.inverterWatts} pure-sine inverter and 800W of panels, with the cables, fuses and mounting hardware in the kit, for {p2.listedPrice}. The catch is that it isn't a plug-and-go box. It's a 24V kit you wire and mount yourself, so choose it for a permanent spot, not for portability.",
       },
       {
         kitSlug: "anker-2400w-anker-solix-f3000-main-unit-only",
@@ -73,7 +73,7 @@ export const decisionGuides: DecisionGuideMeta[] = [
     receiptMode: "autonomy",
     effectiveLoadWatts: 75,
     receiptNote:
-      "Here's the honest part: every kit in this cohort is an integrated power-station-plus-panel bundle, so **missing-parts cost is [[const:$0]] — there's nothing left to buy to make it run a fridge**. The real receipt for this class isn't hidden parts, it's **runtime**: what your money actually buys is fridge-hours. (About 29 of our 439 catalog kits *do* hide required parts — component kits like a panel-and-controller starter that ships with no battery — those carry a real Completion Gap Receipt. These don't.)",
+      "Here's the honest part: apart from the #2 pick, which you wire yourself, these are integrated power stations, so **missing-parts cost is [[const:$0]] — there's nothing left to buy to make it run a fridge**. The real receipt for this class isn't hidden parts, it's **runtime**: what your money actually buys is fridge-hours. (About 29 of our 439 catalog kits *do* hide required parts — component kits like a panel-and-controller starter that ships with no battery — those carry a real Completion Gap Receipt. These don't.)",
     sections: [
       {
         heading: "The load profile: what a fridge actually pulls",
@@ -94,7 +94,7 @@ That two-part gate is exactly why we filtered to **inverter ≥ 2,000W and stora
       },
       {
         heading: "The 3 kits that win",
-        body: `All five picks below are **LiFePO4 and pure-sine** integrated stations — they pass the chemistry and surge-headroom rules cleanly. The podium leads with the best-value pick; the single buy link on the page sits on it. Each kit name links to its full audit.`,
+        body: `All five picks below are **LiFePO4 and pure-sine**. Four are integrated stations and #2 is a kit you wire. They pass the chemistry and surge-headroom rules cleanly. The podium leads with the best-value pick; the single buy link on the page sits on it. Each kit name links to its full audit.`,
       },
       {
         heading: "Gap-closing BOM: what you still need",
@@ -108,7 +108,7 @@ Need the next size up, or want to compare side by side? See the [2,000W solar ki
       },
     ],
     whyWon: [
-      "Every podium kit clears the 2,000W pure-sine surge bar with real headroom — the #1 at 2,400W, the autonomy pick at 5,000W.",
+      "Every podium kit clears the 2,000W pure-sine surge bar with real headroom — the #1 at 2,400W, the longest-runtime pick at 3,000W.",
       "All are LiFePO4 (holds charge for months, deep-cycles daily) and ship with their own panels, so they can actually recharge off-grid.",
       "Each is priced and spec'd from live data, ranked by cost-per-watt-hour — not a single-brand blog recommending its own box.",
     ],
@@ -131,13 +131,11 @@ Need the next size up, or want to compare side by side? See the [2,000W solar ki
       {
         question: "Can a solar generator run a fridge and a freezer together?",
         answer:
-          "Yes — but plan for the combined cycling load (often 2.5–3.5 kWh/day) and the simultaneous surges. A kit with ~5 kWh of storage, a 3,000W+ inverter, and 1,000W+ of panels (like our autonomy pick) handles both comfortably; a 2,000W single-fridge unit will be marginal.",
+          "Yes — but plan for the combined cycling load (often 2.5–3.5 kWh/day) and the simultaneous surges. A kit with ~5 kWh of storage, a 3,000W+ inverter, and 800W+ of panels (like our #2 pick) handles both comfortably; a 2,000W single-fridge unit will be marginal.",
       },
     ],
     claims: [
-      { pick: "p2", metric: "costPerWh", direction: "lowest", note: "#2 most autonomy per dollar (lowest $/Wh)" },
-      { pick: "p2", metric: "storageWh", direction: "highest", note: "#2 most storage (5,120Wh)" },
-      { pick: "p2", metric: "inverterWatts", direction: "highest", note: "#2 autonomy pick at 5,000W" },
+      { pick: "p2", metric: "storageWh", direction: "highest", note: "#2 most runtime" },
     ],
     publishedAt: "2026-06-19T00:00:00Z",
     updatedAt: "2026-06-19T00:00:00Z",
@@ -307,10 +305,10 @@ Walk the wiring in [solar installation & DIY](/learn/solar-installation-diy), an
     cohortShortlistCount: 56,
     picks: [
       {
-        kitSlug: "bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only",
-        label: "Best $/Wh — most battery per dollar",
+        kitSlug: "core-7kw-core-plus-2-x-100ah-24v-lfp-battery-5kwh",
+        label: "Best complete cabin kit",
         rationale:
-          "The most storage you can buy per dollar in this cohort: 5,120Wh of LiFePO4 at {p1.costPerWh}, with a 5,000W inverter that won't flinch at a ½-HP well pump's 2,000–3,500W startup spike — the single biggest reason cabin kits fail. That surge headroom plus 1,800W of panels to refill it makes this the pick for a fridge, a pump, and a couple of cloudy days. One caveat to confirm on the retailer page: the \"unit only\" listing is an integrated bundle in our data (panels, battery, inverter, controller, wiring, and mounting all flagged included) — verify the panel array before you buy. Flat at {p1.listedPrice} across its full 37-point history, so buy when you need it.",
+          "The most complete cabin system here you can buy for one price. {p1.listedPrice} covers {p1.storageWh} of LiFePO4, a {p1.inverterWatts} pure-sine hybrid inverter, four 200W panels, the cables and fuses, and the mounting hardware. That's enough to run a fridge, lights and a router and refill by day. You wire it yourself from the supplied diagrams. If you're on a well, check your pump's startup draw against the inverter's surge rating first, or add a soft starter.",
         cta: true,
       },
       {
@@ -321,9 +319,9 @@ Walk the wiring in [solar installation & DIY](/learn/solar-installation-diy), an
       },
       {
         kitSlug: "renogy-400w-complete-lifepo4",
-        label: "Best true component kit — most \"cabin-real\"",
+        label: "Best smaller component kit",
         rationale:
-          "The only kit on the list that itemizes a real wired build: 400W of panels, a 40A MPPT controller, a 200Ah (2,560Wh) LiFePO4 battery, a 2,000W pure-sine inverter, and Bluetooth monitoring — completeness 100, the highest in the cohort. At {p3.costPerWh} it's the priciest per watt-hour here, and that's the honest tradeoff: you're paying for a mountable, expandable, rack-style system instead of a sealed box. The 2,000W inverter sits right at the floor, so pair it with a soft starter if you're on a submersible well. Price history is a single observation, so we won't fake a trend — treat list price as current.",
+          "The smaller of the two wired builds here: 400W of panels, a 40A MPPT controller, a 200Ah (2,560Wh) LiFePO4 battery, a 2,000W pure-sine inverter, and Bluetooth monitoring — completeness 100. At {p3.costPerWh} it's the priciest per watt-hour here, and that's the honest tradeoff: you're paying for a mountable, expandable, rack-style system instead of a sealed box. The 2,000W inverter sits right at the floor, so pair it with a soft starter if you're on a submersible well. Price history is a single observation, so we won't fake a trend — treat list price as current.",
       },
       {
         kitSlug: "anker-2400w-anker-solix-f3000-main-unit-only",
@@ -355,7 +353,7 @@ But the number that actually decides whether your cabin works isn't panel watts 
         heading: "The verdict: a cabin's three killers",
         body: `Three failure patterns fire for a typical cabin load, and two of them are **blockers** — they don't just shrink runtime, they shut the inverter off or blow the budget:
 
-- 🔴 **The well pump (blocker).** A ½-HP pump runs ~750W but inrush spikes 2,000–3,500W on every start. The fix is a low-frequency 3,000W+ pure-sine inverter or a soft starter / CSCR control box. This is why we steer cabin buyers on a submersible well toward the 3,000W–5,000W kits (the Bluetti, Jackery, and Anker), not the 2,000W ones.
+- 🔴 **The well pump (blocker).** A ½-HP pump runs ~750W but inrush spikes 2,000–3,500W on every start. The fix is a low-frequency 3,000W+ pure-sine inverter or a soft starter / CSCR control box. This is why we steer cabin buyers on a submersible well toward the 3,000W+ kits (the CORE PLUS, Jackery, and Anker), not the 2,000W ones.
 - 🟡 **The fridge that never sleeps (warning).** Compressors pull 3–5× running watts to start and cycle 24/7, so they quietly dominate your daily watt-hours — especially in summer heat. Size the battery for all-day cycling and add ~30% in hot climates; modified-sine shortens compressor life, so every kit here is pure-sine.
 - 🔴 **Electric resistance heat (blocker).** This is the #1 way off-grid systems get blown out: a 1,500W space heater a few hours a day can need more panel and battery than the rest of your loads combined. Heat with propane or wood and keep electric as spot backup only.
 
@@ -363,9 +361,9 @@ That's why this page filters to **≥2,000W inverters** and recommends 3,000W+ p
       },
       {
         heading: "The shortlist: five cabin kits that win",
-        body: `All five picks are **LiFePO4 and pure-sine**, clear the 2,000W inverter floor, and carry a real 6-month price history. The podium below ranks on what matters for a cabin — battery per dollar, surge headroom, and how "cabin-real" the build is — with the single buy link on the #1 value pick. Each kit name links to its full audit.
+        body: `All five picks are **LiFePO4 and pure-sine**, clear the 2,000W inverter floor, and carry a real 6-month price history. The podium below ranks on what matters for a cabin — completeness, battery per dollar, and surge headroom — with the single buy link on the #1 pick. Each kit name links to its full audit.
 
-The honest split: the **Bluetti, Jackery, and Anker F3000** are integrated stations with big inverters (3,000–5,000W) that survive a well pump; the **Renogy and Anker C2000** are smaller 2,000–2,400W systems better suited to a pump-free cabin or one running a soft starter. The Renogy is the only true wired, mountable, expandable component build — completeness 100 — which is the right shape if you plan to grow the system. Compare any two [head-to-head](/compare), or step up to the [2,000W solar kit](/2000-watt-solar-kit) class.`,
+The honest split: the **Jackery and Anker F3000** are integrated stations with big inverters (3,000–3,600W) for a well pump; the **CORE PLUS** is a wired 3,000W kit with panels and mounting hardware included; the **Renogy and Anker C2000** are smaller 2,000–2,400W systems better suited to a pump-free cabin or one running a soft starter. The CORE PLUS and the Renogy are the two wired, mountable builds — both completeness 100 — which is the right shape if you plan to grow the system. Compare any two [head-to-head](/compare), or step up to the [2,000W solar kit](/2000-watt-solar-kit) class.`,
       },
       {
         heading: "The receipt and the gap-closing BOM: what brand pages hide",
@@ -384,7 +382,7 @@ We flag exactly which line items each kit includes versus omits from its own BOM
     ],
     whyWon: [
       "Every podium kit is LiFePO4 and pure-sine, clears the 2,000W inverter floor, and ships with its own panels — so it can actually recharge off-grid at a cabin.",
-      "The three big-inverter picks (5,000W / 3,000W / 3,600W) carry real surge headroom for a ½-HP well pump, the load that quietly kills undersized cabin kits.",
+      "The three big-inverter picks (3,000W / 3,000W / 3,600W) meet the 3,000W bar for a ½-HP well pump, the load that quietly kills undersized cabin kits.",
       "Each is priced, spec'd, and ranked from live data against the other 55 cabin kits — cost-per-watt-hour and a verifiable 6-month price history, not a single brand recommending its own box.",
     ],
     whyFailed: [
@@ -396,7 +394,7 @@ We flag exactly which line items each kit includes versus omits from its own BOM
       {
         question: "How much should an off-grid solar system cost for a small cabin?",
         answer:
-          "For a near-complete LiFePO4 station that clears a cabin's surge loads, plan roughly [[const:$1,300–$2,000]] — our five cabin picks list from {p5.listedPrice} to {p3.listedPrice}. Because these ship with panels, battery, and inverter integrated, the real build cost is close to the sticker; budget another ~[[const:$100–$300]] for panel mounts, monitoring, and a soft starter if you're on a well.",
+          "For a near-complete LiFePO4 station that clears a cabin's surge loads, plan roughly [[const:$1,000–$2,600]] — our five cabin picks list from {p5.listedPrice} to {p1.listedPrice}. Because these ship with panels, battery, and inverter integrated, the real build cost is close to the sticker; budget another ~[[const:$100–$300]] for panel mounts, monitoring, and a soft starter if you're on a well.",
       },
       {
         question: "How much solar power do I need for an off-grid cabin?",
@@ -410,14 +408,11 @@ We flag exactly which line items each kit includes versus omits from its own BOM
       },
     ],
     claims: [
-      { pick: "p1", metric: "costPerWh", direction: "lowest", note: "#1 most battery per dollar (lowest $/Wh)" },
+      { pick: "p1", metric: "storageWh", direction: "highest", note: "#1 biggest battery on the page" },
       { pick: "p3", metric: "completeness", direction: "highest", note: "#3 completeness 100, highest in cohort" },
       { pick: "p3", metric: "costPerWh", direction: "highest", note: "#3 priciest per watt-hour here" },
       { pick: "p5", metric: "listedPrice", direction: "lowest", note: "#5 cheapest path / lowest outlay" },
-      // p2 and p3 list within ~$20 of each other and swap on routine price refreshes, so the
-      // FAQ quotes the live top-end figure and this guard follows whichever pick actually
-      // holds it (p3 as of 2026-08-28), rather than pinning a pick that drifts.
-      { pick: "p3", metric: "listedPrice", direction: "highest", note: "FAQ price-range top end" },
+      { pick: "p1", metric: "listedPrice", direction: "highest", note: "FAQ price-range top end" },
     ],
     publishedAt: "2026-06-19T00:00:00Z",
     updatedAt: "2026-06-19T00:00:00Z",
@@ -629,10 +624,10 @@ Budget roughly **[[const:$250–$600]]** of integration parts on top of a hardwi
           "The lowest entry for a 12V hard-wired shed, and the kit that teaches the hidden-cost lesson. Advertised at {p4.listedPrice}, its real build cost is {p4.trueCost}: the mounting hardware is \"Not included\" and there's no battery monitor (the data names a Victron SmartShunt as the gap, ~+{p4.missingCost}). You get 1,280Wh of LiFePO4, but the {p4.listedPrice} sticker is a {p4.trueCost} working system — which is exactly why a {p1.listedPrice} integrated unit can beat it.",
       },
       {
-        kitSlug: "bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only",
+        kitSlug: "eco-worthy-400w-ultra-280ah",
         label: "Big-bank ceiling pick",
         rationale:
-          "The \"run a fridge and tools all day\" ceiling under [[const:$1,500]]. Its 5,120Wh of LiFePO4 is the cheapest real storage in the cohort at {p5.costPerWh}, behind a 5,000W pure-sine inverter — the most surge headroom on the shortlist — with the panels, mounting, and monitoring already in the box ({p5.missingCost} hidden). At {p5.listedPrice} it has held flat for six months with no dip to wait for, so buy it when you need the runtime — no other kit here gives you this much battery, or this much inverter, for the money.",
+          "The most battery you can get here under [[const:$1,500]]. {p5.listedPrice} buys {p5.storageWh} of LiFePO4 at {p5.costPerWh}, a {p5.inverterWatts} inverter, four 100W panels, a 40A MPPT controller and the cables. It's a 12V kit you wire yourself, not a plug-in station. Buy it when you want a shop fridge and tools running all day. For a compressor or table saw, the 2,400W #3 pick has more inverter.",
       },
     ],
     receiptMode: "autonomy",
@@ -667,7 +662,7 @@ A shop fridge is a milder version of the same lesson: pure-sine only, and size f
 - **#2 Bluetti AC180P — {p2.listedPrice}.** {p2.costPerWh}, 1,440Wh — the storage step-up for a shop fridge.
 - **#3 EcoFlow DELTA 3 Max + 2×200W panels — {p3.listedPrice}.** 2,400W inverter, {p3.costPerWh} — the workshop-grade pick.
 - **#4 Eco-Worthy 200W Complete — {p4.listedPrice} sticker / {p4.trueCost} real.** The DIY budget entry; read the receipt below.
-- **#5 Bluetti RV5 Power Hub — {p5.listedPrice}.** 5,120Wh at {p5.costPerWh} behind a 5,000W inverter — the all-day ceiling.
+- **#5 Eco-Worthy 400W Ultra — {p5.listedPrice}.** {p5.storageWh} at {p5.costPerWh} behind a 2,000W inverter — the all-day battery, if you'll wire it.
 
 Each name links to its full audit. To see the whole shed-rated pool, browse [best solar kits for a shed](/best-for/shed) or run a [side-by-side compare](/compare).`,
       },
@@ -711,7 +706,6 @@ See exactly [how real build cost is calculated](/how-real-build-cost-is-calculat
       { pick: "p2", metric: "costPerWh", direction: "lowest", among: ["p1", "p2"], note: "#2 'below the Anker's' — p2 < p1 $/Wh" },
       { pick: "p1", metric: "listedPrice", direction: "lowest", among: ["p1", "p2", "p3", "p5"], note: "#1 cheapest complete setup" },
       { pick: "p5", metric: "costPerWh", direction: "lowest", note: "#5 cheapest real storage in the cohort" },
-      { pick: "p5", metric: "inverterWatts", direction: "highest", note: "#5 most surge headroom on the shortlist" },
       { pick: "p5", metric: "storageWh", direction: "highest", note: "#5 most battery — no other kit here" },
     ],
     publishedAt: "2026-06-19T00:00:00Z",
@@ -755,7 +749,7 @@ See exactly [how real build cost is calculated](/how-real-build-cost-is-calculat
         kitSlug: "jackery-2000plus-4085wh-2x200w",
         label: "Best for runtime",
         rationale:
-          "The value buy for long fridge runtime in a complete, panel-included unit. At 4,085Wh and {p2.costPerWh} it carries the most raw storage of the three complete picks, and it works out to {p2.costPerW} of included solar against {p3.costPerW} for the #3 pick. Its 3,000W pure-sine inverter clears the surge gate. It's also sitting at its 6-month-low price right now — a strong buy-now signal if you want proven runtime in a unit that ships ready to recharge. (The unit-only #5 packs more watt-hours per dollar, but arrives without panels.)",
+          "The value buy for long fridge runtime in a complete, panel-included unit. At 4,085Wh and {p2.costPerWh} it carries the most raw storage of the three complete picks, and it works out to {p2.costPerW} of included solar against {p3.costPerW} for the #3 pick. Its 3,000W pure-sine inverter clears the surge gate. It's also sitting at its 6-month-low price right now — a strong buy-now signal if you want proven runtime in a unit that ships ready to recharge. (The #5 system has a bigger battery, but it arrives without panels and has to be installed.)",
       },
       {
         kitSlug: "ecoflow-delta-pro-400w",
@@ -770,10 +764,10 @@ See exactly [how real build cost is calculated](/how-real-build-cost-is-calculat
           "The future-proof pick: a 3,600W inverter and 3,072Wh base unit that expands toward 11kWh as your storm-autonomy needs grow. At {p4.listedPrice} it's the cheapest 3,600W entry on the podium ({p4.costPerWh}). One catch — this is the main-unit-only configuration, so it ships without panels; you'll add solar separately if you want to recharge off-grid between storms.",
       },
       {
-        kitSlug: "bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only",
-        label: "Budget / most Wh per dollar",
+        kitSlug: "bluetti-1800w-bluetti-rv-basic-solution-set-rv5-power-hub-b4810-b",
+        label: "Biggest battery (installed, not portable)",
         rationale:
-          "The most backup capacity per dollar on the podium: {kit:bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only.storageKwh} of {kit:bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only.chemistry} at {kit:bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only.costPerWh}, the lowest cost-per-watt-hour here. Unlike a 12V budget build, its {kit:bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only.inverterWatts} pure-sine inverter carries a sump pump's start-up surge under storm load, not just a fridge and a furnace fan. At {kit:bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only.listedPrice} ({kit:bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only.missingCost} hidden) it has held flat for six months — buy it when you want the capacity.",
+          "The biggest battery on the podium: {p5.storageWh} of LiFePO4 behind a {p5.inverterWatts} inverter, enough to carry a sump pump's start-up surge on top of a fridge and a furnace fan. {p5.listedPrice} is the price of the power hub with its B4810 battery. The cheaper \"Unit Only\" listing has no battery. Two catches: it's an RV power system you install, not a station you carry, and it ships without panels.",
       },
     ],
     receiptMode: "autonomy",
@@ -800,7 +794,7 @@ That kills two popular choices outright: anything modified-sine, and anything un
       },
       {
         heading: "The 5 that clear both bars",
-        body: `Nearly every serious home-backup power station today is LiFePO4 — the cohort confirms it (**103 of 108**). All five picks below are LiFePO4 and pure-sine integrated stations, ranked by how cleanly they clear the surge and autonomy gates. The single buy link on this page sits on the **#1 Bluetti AC300** — 2,764Wh and a true 3,000W inverter that carries the fridge, furnace fan, and sump pump with margin.
+        body: `Nearly every serious home-backup power station today is LiFePO4 — the cohort confirms it (**103 of 108**). All five picks below are LiFePO4 and pure-sine (#5 is an installed system, not a portable one), ranked by how cleanly they clear the surge and autonomy gates. The single buy link on this page sits on the **#1 Bluetti AC300** — 2,764Wh and a true 3,000W inverter that carries the fridge, furnace fan, and sump pump with margin.
 
 Each kit name links to its full audit on [portable power](/portable-power), and you can run any two head-to-head on [compare](/compare). Need more than a single station? Whole-home systems are a different class — start at [portable power](/portable-power) and step up from there.`,
       },
@@ -854,7 +848,7 @@ None of that is a price-hiding trick — it's the difference between "rides out 
       // quotes both live figures instead of calling either one "cheapest", so there is no
       // superlative left to guard here.
       { pick: "p4", metric: "listedPrice", direction: "lowest", among: ["p3", "p4"], note: "#4 cheapest 3,600W entry" },
-      { pick: "p5", metric: "costPerWh", direction: "lowest", note: "#5 lowest $/Wh here / most capacity per dollar" },
+      { pick: "p5", metric: "storageWh", direction: "highest", note: "#5 biggest battery on the podium" },
     ],
     publishedAt: "2026-06-19T00:00:00Z",
     updatedAt: "2026-06-19T00:00:00Z",
@@ -1619,7 +1613,7 @@ If your inverter is **modified sine**, fix that first — no amount of battery m
       },
       {
         label: "Best for a cabin",
-        kitSlug: "bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only",
+        kitSlug: "core-7kw-core-plus-2-x-100ah-24v-lfp-battery-5kwh",
         sourceGuideSlug: "off-grid-solar-kit-for-cabin",
         audience: "A weekend cabin's lights, fridge and electronics",
         thesis:
