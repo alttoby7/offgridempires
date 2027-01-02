@@ -539,7 +539,8 @@
         "delta2",
         "delta2max"
       ],
-      "status": "approved"
+      "status": "rejected",
+      "rejected_note": "Rejected 2027-01-02: EcoFlow discontinued the new DELTA 2 Max; the handle now 301s to DELTA 3 Max, a different product, and only a sold-out refurbished unit remains. Not remapped."
     },
     {
       "shopify_handle": "delta-2-max-portable-power-station",
