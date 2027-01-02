@@ -98,7 +98,7 @@ That two-part gate is exactly why we filtered to **inverter ≥ 2,000W and stora
       },
       {
         heading: "Gap-closing BOM: what you still need",
-        body: `For these integrated stations, the gap to *run a fridge* is essentially zero — the panel, battery, inverter, and cables are in the box. The honest upgrades people actually reach for are **optional, not required**:
+        body: `For these integrated stations, the gap to *run a fridge* is essentially zero — the battery, inverter, and cables are in the box. To recharge off-grid you also need panels, which #1, #2 and #5 include and the two main-unit-only picks don't. The honest upgrades people actually reach for are **optional, not required**:
 
 - A **second panel or expansion battery** if you want multi-day autonomy through a cloudy stretch.
 - A **heavy-gauge outdoor extension cord** to reach the fridge without voltage drop.
@@ -109,7 +109,7 @@ Need the next size up, or want to compare side by side? See the [2,000W solar ki
     ],
     whyWon: [
       "Every podium kit clears the 2,000W pure-sine surge bar with real headroom — the #1 at 2,400W, the longest-runtime pick at 3,000W.",
-      "All are LiFePO4 (holds charge for months, deep-cycles daily) and ship with their own panels, so they can actually recharge off-grid.",
+      "All are LiFePO4 (holds charge for months, deep-cycles daily). The top two and #5 include panels, so they can recharge off-grid as sold; the two Anker main units need panels added.",
       "Each is priced and spec'd from live data, ranked by cost-per-watt-hour — not a single-brand blog recommending its own box.",
     ],
     whyFailed: [
@@ -327,7 +327,7 @@ Walk the wiring in [solar installation & DIY](/learn/solar-installation-diy), an
         kitSlug: "anker-2400w-anker-solix-f3000-main-unit-only",
         label: "Best value all-in-one",
         rationale:
-          "A big-inverter all-in-one: 3,072Wh of LiFePO4, a 3,600W inverter with plenty of room to stack a microwave or pump on top of the fridge, and 2,400W of panels — at {p4.costPerWh}. Last listed at {p4.listedPrice}; its in-stock price has ranged {p4.low6mo}–{p4.high6mo} over six months, so check the buy-or-wait table below before you order. The integrated unit ships near-complete (completeness 86, missing-parts cost {p4.missingCost}).",
+          "A big-inverter all-in-one: 3,072Wh of LiFePO4, a 3,600W inverter with plenty of room to stack a microwave or pump on top of the fridge, and room for up to 2,400W of solar — at {p4.costPerWh}. Panels aren't included. Last listed at {p4.listedPrice}; its in-stock price has ranged {p4.low6mo}–{p4.high6mo} over six months, so check the buy-or-wait table below before you order. The integrated unit ships near-complete (completeness 86, missing-parts cost {p4.missingCost}).",
       },
       {
         kitSlug: "anker-4kw-anker-solix-c2000-gen-2-main-unit-only",
@@ -381,7 +381,7 @@ We flag exactly which line items each kit includes versus omits from its own BOM
       },
     ],
     whyWon: [
-      "Every podium kit is LiFePO4 and pure-sine, clears the 2,000W inverter floor, and ships with its own panels — so it can actually recharge off-grid at a cabin.",
+      "Every podium kit is LiFePO4 and pure-sine and clears the 2,000W inverter floor. The top three include panels; the two Anker main units need them added.",
       "The three big-inverter picks (3,000W / 3,000W / 3,600W) meet the 3,000W bar for a ½-HP well pump, the load that quietly kills undersized cabin kits.",
       "Each is priced, spec'd, and ranked from live data against the other 55 cabin kits — cost-per-watt-hour and a verifiable 6-month price history, not a single brand recommending its own box.",
     ],
@@ -487,7 +487,7 @@ We flag exactly which line items each kit includes versus omits from its own BOM
     ],
     receiptMode: "missing-parts",
     receiptNote:
-      "Two truths here. The plug-and-play picks (EcoFlow, Bluetti, Anker) are genuinely complete — **missing-parts cost is [[const:$0]]**, the panel, battery, inverter, and cables are in the box, and that's their whole appeal. The hardwired #1 scores 100/100 on *kit* completeness, but a permanent coach install still needs install-side parts the kit BOM doesn't carry: roof mounts/tilt brackets (~[[const:$30–$120]]), a Class-T or ANL fuse + holder on the inverter cable (~[[const:$25–$60]]), a DC fuse block / bus bars (~[[const:$40–$90]]), a battery shunt if not included (~[[const:$30–$200]]), a transfer switch or shore-power inlet (~[[const:$60–$200]]), and cable upgrades/lugs/gland (~[[const:$30–$80]]) — roughly [[const:$250–$600]] of integration parts on top of the kit. Two in-cohort kits also carry a *modeled* gap: WindyNation 400W ([[const:+$170]]) and Eco-Worthy 200W ([[const:+$125]]) look cheap but aren't complete.",
+      "Two truths here. The plug-and-play bundles (EcoFlow, Bluetti, Anker C2000) are genuinely complete — **missing-parts cost is [[const:$0]]**, the panel, battery, inverter, and cables are in the box, and that's their whole appeal. The hardwired #1 scores 100/100 on *kit* completeness, but a permanent coach install still needs install-side parts the kit BOM doesn't carry: roof mounts/tilt brackets (~[[const:$30–$120]]), a Class-T or ANL fuse + holder on the inverter cable (~[[const:$25–$60]]), a DC fuse block / bus bars (~[[const:$40–$90]]), a battery shunt if not included (~[[const:$30–$200]]), a transfer switch or shore-power inlet (~[[const:$60–$200]]), and cable upgrades/lugs/gland (~[[const:$30–$80]]) — roughly [[const:$250–$600]] of integration parts on top of the kit. Two in-cohort kits also carry a *modeled* gap: WindyNation 400W ([[const:+$170]]) and Eco-Worthy 200W ([[const:+$125]]) look cheap but aren't complete.",
     sections: [
       {
         heading: "What you're actually powering on a boondock day",
@@ -515,7 +515,7 @@ See how we derive these verdicts in our [methodology](/methodology).`,
 - **#1 Renogy 400W** — the only complete hardwired LiFePO4 kit in the cohort. Buy this if you want power permanently wired into the coach.
 - **#2 EcoFlow DELTA 3 Max + 2×200W panels** — lowest cost-per-Wh of the complete picks ({p2.costPerWh}). The plug-and-play value anchor.
 - **#3 Bluetti AC180P double-kit** — mid-coach, extra panel wattage for shaded parking.
-- **#4 Anker C1000** — cheapest door in; flagged panel-included (600W) in our data, but confirm the array on the listing before you buy.
+- **#4 Anker C1000** — cheapest door in; main unit only, so panels are extra.
 - **#5 Anker C2000** — most inverter headroom of the plug-and-play picks for a bigger coach.
 
 Each kit name links to its full [audit](/kits). The single buy link on this page sits on the #1 pick. Want the broader set? Browse [RV-rated solar kits](/best-for/rv).`,
@@ -555,7 +555,7 @@ Budget roughly **[[const:$250–$600]]** of integration parts on top of a hardwi
       {
         question: "What do I still need to buy beyond the kit?",
         answer:
-          "For the plug-and-play stations (EcoFlow, Bluetti, Anker), essentially nothing — they ship complete, with [[const:$0]] in missing parts. For a hardwired install like the Renogy 400W, the kit covers every component but a permanent coach integration still adds install-side parts: roof mounts, a Class-T or ANL fuse on the inverter cable, a DC fuse block/bus bars, a battery shunt if not bundled, a transfer switch or shore-power inlet, and cable upgrades — roughly [[const:$250–$600]] total.",
+          "For the plug-and-play bundles (EcoFlow, Bluetti, Anker C2000), essentially nothing — they ship complete, with [[const:$0]] in missing parts. For a hardwired install like the Renogy 400W, the kit covers every component but a permanent coach integration still adds install-side parts: roof mounts, a Class-T or ANL fuse on the inverter cable, a DC fuse block/bus bars, a battery shunt if not bundled, a transfer switch or shore-power inlet, and cable upgrades — roughly [[const:$250–$600]] total.",
       },
       {
         question: "How big a solar kit do I need for boondocking?",
@@ -594,7 +594,7 @@ Budget roughly **[[const:$250–$600]]** of integration parts on top of a hardwi
       controllerType: "mppt",
       batteryChemistry: "lifepo4",
     },
-    cohortLabel: "shed-rated, complete, and under [[const:$1,500]] (panel + battery + inverter, real build cost)",
+    cohortLabel: "shed-rated and under [[const:$1,500]] (real build cost)",
     cohortHeadlineCount: 26,
     cohortShortlistCount: 5,
     picks: [
@@ -602,14 +602,14 @@ Budget roughly **[[const:$250–$600]]** of integration parts on top of a hardwi
         kitSlug: "anker-600w-anker-solix-c1000-gen-2-main-unit-only",
         label: "Best value",
         rationale:
-          "The default shed pick. Its 2,000W pure-sine inverter clears real shop tools, the 1,024Wh LiFePO4 battery runs lights, a laptop, and intermittent power tools through a work day, and the 600W of solar input refills it. At {p1.listedPrice} with {p1.missingCost} in hidden parts it's the cheapest complete, surge-ready setup in the cohort — {p1.costPerWh}, plug-and-play, nothing left to buy. If you want lights, electronics, and occasional tools in a shed, start here, stock permitting — when it's marked sold out, the buy link moves to the next pick that's in stock.",
+          "The default shed pick. Its 2,000W pure-sine inverter clears real shop tools, the 1,024Wh LiFePO4 battery runs lights, a laptop, and intermittent power tools through a work day, and the 600W of solar input refills it. At {p1.listedPrice} ({p1.costPerWh}) it's the cheapest surge-ready station here. It's the main unit only, so add a panel if the shed has no outlet to recharge from. If you want lights, electronics, and occasional tools in a shed, start here, stock permitting — when it's marked sold out, the buy link moves to the next pick that's in stock.",
         cta: true,
       },
       {
         kitSlug: "bluetti-500w-ac180p-bluetti-ac180p-main-unit-only",
         label: "More storage per dollar",
         rationale:
-          "The step-up when a shop fridge or longer tool sessions are in play. At {p2.costPerWh} — below the Anker's {p1.costPerWh} — it packs 1,440Wh of LiFePO4, about 40% more battery, behind an 1,800W pure-sine inverter, all for {p2.listedPrice} with no hidden parts. Buy this if your shed has a beer fridge cycling 24/7 or you run power tools for hours, not minutes.",
+          "The step-up when a shop fridge or longer tool sessions are in play. At {p2.costPerWh} — below the Anker's {p1.costPerWh} — it packs 1,440Wh of LiFePO4, about 40% more battery, behind an 1,800W pure-sine inverter, all for {p2.listedPrice}. It's also the main unit only, with no panel in the box. Buy this if your shed has a beer fridge cycling 24/7 or you run power tools for hours, not minutes.",
       },
       {
         kitSlug: "ecoflow-ecoflow-delta-black-nomad-kit-2-x-200w-folding-solar-p",
@@ -621,7 +621,7 @@ Budget roughly **[[const:$250–$600]]** of integration parts on top of a hardwi
         kitSlug: "eco-worthy-200w-complete",
         label: "DIY budget — read the receipt",
         rationale:
-          "The lowest entry for a 12V hard-wired shed, and the kit that teaches the hidden-cost lesson. Advertised at {p4.listedPrice}, its real build cost is {p4.trueCost}: the mounting hardware is \"Not included\" and there's no battery monitor (the data names a Victron SmartShunt as the gap, ~+{p4.missingCost}). You get 1,280Wh of LiFePO4, but the {p4.listedPrice} sticker is a {p4.trueCost} working system — which is exactly why a {p1.listedPrice} integrated unit can beat it.",
+          "The lowest entry for a 12V hard-wired shed, and the kit that teaches the hidden-cost lesson. Advertised at {p4.listedPrice}, its real build cost is {p4.trueCost}: the mounting hardware is \"Not included\" and there's no battery monitor (the data names a Victron SmartShunt as the gap, ~+{p4.missingCost}). You get 1,280Wh of LiFePO4, but the {p4.listedPrice} sticker is a {p4.trueCost} working system — so compare the real number, not the sticker.",
       },
       {
         kitSlug: "eco-worthy-400w-ultra-280ah",
@@ -633,7 +633,7 @@ Budget roughly **[[const:$250–$600]]** of integration parts on top of a hardwi
     receiptMode: "autonomy",
     effectiveLoadWatts: 130,
     receiptNote:
-      "Here's the honest part: the top three picks are integrated power-station bundles, so their **missing-parts cost is [[const:$0]] — there's nothing left to buy to power a shed**. For this class the real receipt isn't hidden parts, it's **runtime** — what your money buys is hours of lights, tools, and a fridge before the battery needs sun. The hidden-cost trap shows up on the DIY \"kits\": the Eco-Worthy 200W advertises **{p4.listedPrice} but builds to {p4.trueCost}** once you add the mounting and the battery monitor it ships without. That {p4.missingCost} gap is the whole reason a {p1.listedPrice} integrated unit can beat a {p4.listedPrice} kit.",
+      "Here's the honest part: the top three picks are integrated power stations, so **there's no inverter, controller or wiring left to buy**. Only #3 includes panels. #1 and #2 are main units, so budget for a panel if you can't recharge from an outlet. For this class the real receipt isn't hidden parts, it's **runtime** — what your money buys is hours of lights, tools, and a fridge before the battery needs sun. The hidden-cost trap shows up on the DIY \"kits\": the Eco-Worthy 200W advertises **{p4.listedPrice} but builds to {p4.trueCost}** once you add the mounting and the battery monitor it ships without. Compare that real number with the cost of a station plus a panel before you choose.",
     sections: [
       {
         heading: "The load profile: what a shed or workshop actually pulls",
@@ -656,9 +656,9 @@ A shop fridge is a milder version of the same lesson: pure-sine only, and size f
       },
       {
         heading: "The shortlist: five kits that clear the bar",
-        body: `Every pick below is **LiFePO4 and pure-sine**, shed-rated, and under [[const:$1,500]]. The podium runs from the cheapest complete setup up to the biggest battery; the single buy link on the page sits on the highest-ranked pick that is in stock.
+        body: `Every pick below is **LiFePO4 and pure-sine**, shed-rated, and under [[const:$1,500]]. The podium runs from the cheapest station up to the biggest battery; the single buy link on the page sits on the highest-ranked pick that is in stock.
 
-- **#1 Anker SOLIX C1000 — {p1.listedPrice}.** Cheapest complete, surge-ready floor. 2,000W inverter, 1,024Wh, {p1.missingCost} hidden.
+- **#1 Anker SOLIX C1000 — {p1.listedPrice}.** Cheapest surge-ready station. 2,000W inverter, 1,024Wh, panel sold separately.
 - **#2 Bluetti AC180P — {p2.listedPrice}.** {p2.costPerWh}, 1,440Wh — the storage step-up for a shop fridge.
 - **#3 EcoFlow DELTA 3 Max + 2×200W panels — {p3.listedPrice}.** 2,400W inverter, {p3.costPerWh} — the workshop-grade pick.
 - **#4 Eco-Worthy 200W Complete — {p4.listedPrice} sticker / {p4.trueCost} real.** The DIY budget entry; read the receipt below.
@@ -668,7 +668,7 @@ Each name links to its full audit. To see the whole shed-rated pool, browse [bes
       },
       {
         heading: "The receipt and the gap: sticker price vs real build cost",
-        body: `The top three picks are integrated power stations — the panel, battery, inverter, and cables are in the box, so the gap to power a shed is **nothing**. That [[const:$0]] hidden cost is the real reason a {p1.listedPrice} unit can beat a {p4.listedPrice} "kit."
+        body: `The top three picks are integrated power stations — the battery, inverter, and cables are in the box. The #3 pick also includes panels. #1 and #2 don't, so add a panel to their price if the shed has no outlet.
 
 The DIY picks tell the other story. The **Eco-Worthy 200W advertises {p4.listedPrice} but builds to {p4.trueCost}**: the mounting hardware is "Not included," and there's no battery monitor (a Victron SmartShunt, ~+{p4.missingCost}). If you go DIY, budget the gap list up front — Z-bracket roof or wall mounts (~[[const:$25–40]]), a battery monitor, and a properly rated breaker or fuse if you're hard-wiring into shed lights. Watch out for "main unit only" listings too: a cheap-looking per-watt-hour price often means there's no panel in the box at all.
 
@@ -677,7 +677,7 @@ See exactly [how real build cost is calculated](/how-real-build-cost-is-calculat
     ],
     whyWon: [
       "Every podium kit is LiFePO4 and pure-sine, with an inverter at or above 2,000W — enough to clear real shop-tool surges, not just the running watts.",
-      "The top three are integrated stations with [[const:$0]] in hidden parts, so a {p1.listedPrice} unit is genuinely a {p1.listedPrice} working system — nothing left to buy.",
+      "The top three are integrated stations with the battery, inverter and controller built in, and we say plainly which ones still need a panel.",
       "All five are priced and ranked from live data by real build cost and cost-per-watt-hour, from the {p1.listedPrice} floor to the {p5.costPerWh} storage ceiling.",
     ],
     whyFailed: [
@@ -704,7 +704,7 @@ See exactly [how real build cost is calculated](/how-real-build-cost-is-calculat
     ],
     claims: [
       { pick: "p2", metric: "costPerWh", direction: "lowest", among: ["p1", "p2"], note: "#2 'below the Anker's' — p2 < p1 $/Wh" },
-      { pick: "p1", metric: "listedPrice", direction: "lowest", among: ["p1", "p2", "p3", "p5"], note: "#1 cheapest complete setup" },
+      { pick: "p1", metric: "listedPrice", direction: "lowest", among: ["p1", "p2", "p3", "p5"], note: "#1 cheapest station" },
       { pick: "p5", metric: "costPerWh", direction: "lowest", note: "#5 cheapest real storage in the cohort" },
       { pick: "p5", metric: "storageWh", direction: "highest", note: "#5 most battery — no other kit here" },
     ],
@@ -1635,7 +1635,7 @@ If your inverter is **modified sine**, fix that first — no amount of battery m
         sourceGuideSlug: "solar-kit-for-shed-or-workshop",
         audience: "A shed or workshop on a budget",
         thesis:
-          "The cheapest complete way to light and power a small structure, once the hidden costs are added.",
+          "The cheapest surge-ready station for a small structure. Add a panel if there's no outlet to recharge it.",
         failureMode: "Budget kits whose sticker hides the panel, battery or wiring you still need.",
       },
       {

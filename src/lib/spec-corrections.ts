@@ -6,6 +6,9 @@ import { computeUseCaseRatings } from "./use-case-ratings";
  * It read the RV5 product page's 1,800W solar INPUT limit as included panels, and
  * gave the "Unit Only" variant the B4810 battery that only the sets include.
  * Checked against shopsolarkits.com on 2027-01-02.
+ *
+ * Any other "[Main Unit Only]" variant has the same input-limit-as-panels error, so
+ * those lose their panels by title.
  */
 const NOT_INCLUDED: Record<string, { panels?: true; battery?: true }> = {
   "bluetti-1800w-bluetti-rv-rv5-power-hub-unit-only": { panels: true, battery: true },
@@ -15,7 +18,9 @@ const NOT_INCLUDED: Record<string, { panels?: true; battery?: true }> = {
 
 export function applySpecCorrections<T extends Kit>(kits: T[]): T[] {
   return kits.map((kit) => {
-    const fix = NOT_INCLUDED[kit.slug];
+    const fix =
+      NOT_INCLUDED[kit.slug] ??
+      (/\bunit only\b/i.test(kit.name) && kit.included.panels ? { panels: true as const, battery: undefined } : undefined);
     if (!fix) return kit;
 
     const panelWatts = fix.panels ? 0 : kit.panelWatts;
@@ -25,8 +30,9 @@ export function applySpecCorrections<T extends Kit>(kits: T[]): T[] {
       ...(fix.panels ? { panels: false } : {}),
       ...(fix.battery ? { battery: false } : {}),
     };
-    const flags = Object.values(included);
-    const completeness = Math.round((flags.filter(Boolean).length / flags.length) * 100);
+    // Seven scored roles, so each missing one costs a seventh.
+    const missing = Number(!!fix.panels) + Number(!!fix.battery);
+    const completeness = Math.max(0, Math.floor(kit.completeness - (100 / 7) * missing));
     const useCaseRatings = computeUseCaseRatings({
       storageWh,
       panelWatts,

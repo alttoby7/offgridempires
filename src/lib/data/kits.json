@@ -16891,26 +16891,24 @@
     "listedPrice": 250,
     "missingCost": 0,
     "trueCost": 250,
-    "panelWatts": 100,
+    "panelWatts": 0,
     "storageWh": 288,
     "inverterWatts": 360,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.87",
-    "costPerW": "$2.50",
-    "useCases": [
-      "shed"
-    ],
+    "costPerW": "N/A",
+    "useCases": [],
     "useCaseRatings": {
       "rv": "poor",
       "cabin": "poor",
-      "shed": "excellent",
+      "shed": "fair",
       "emergency": "poor",
       "homestead": "poor",
-      "boat": "fair"
+      "boat": "poor"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -16924,13 +16922,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/anker-solix-c300x?variant=43420172419212",
     "inStock": false,
     "lastInStockAt": "2026-09-27T12:00:44.396Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "100.00W Solar Array",
-        "specs": "100.00W Solar Array — 100.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -46131,26 +46129,24 @@
     "listedPrice": 549,
     "missingCost": 0,
     "trueCost": 549,
-    "panelWatts": 200,
+    "panelWatts": 0,
     "storageWh": 504,
     "inverterWatts": 0,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$1.09",
-    "costPerW": "$2.75",
-    "useCases": [
-      "shed"
-    ],
+    "costPerW": "N/A",
+    "useCases": [],
     "useCaseRatings": {
       "rv": "poor",
       "cabin": "poor",
-      "shed": "good",
+      "shed": "fair",
       "emergency": "poor",
       "homestead": "poor",
-      "boat": "fair"
+      "boat": "poor"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -46164,13 +46160,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-ac60p?variant=41907031179404",
     "inStock": false,
     "lastInStockAt": "2026-02-23T17:49:51.000Z",
-    "completeness": 71,
+    "completeness": 56,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "200.00W Solar Array",
-        "specs": "200.00W Solar Array — 200.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -47083,29 +47079,27 @@
     "listedPrice": 550,
     "missingCost": 0,
     "trueCost": 550,
-    "panelWatts": 600,
+    "panelWatts": 0,
     "storageWh": 1024,
     "inverterWatts": 2000,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.54",
-    "costPerW": "$0.92",
+    "costPerW": "N/A",
     "useCases": [
-      "rv",
-      "cabin",
       "shed",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "good",
-      "shed": "excellent",
-      "emergency": "fair",
+      "rv": "fair",
+      "cabin": "poor",
+      "shed": "good",
+      "emergency": "poor",
       "homestead": "poor",
-      "boat": "excellent"
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -47119,13 +47113,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/anker-solix-c1000-gen2?variant=44475398783116",
     "inStock": false,
     "lastInStockAt": "2026-12-21T12:00:36.213Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "600.00W Solar Array",
-        "specs": "600.00W Solar Array — 600.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -49644,28 +49638,26 @@
     "listedPrice": 600,
     "missingCost": 0,
     "trueCost": 600,
-    "panelWatts": 200,
+    "panelWatts": 0,
     "storageWh": 768,
     "inverterWatts": 600,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.78",
-    "costPerW": "$3.00",
+    "costPerW": "N/A",
     "useCases": [
-      "rv",
-      "shed",
-      "boat"
+      "shed"
     ],
     "useCaseRatings": {
-      "rv": "good",
+      "rv": "fair",
       "cabin": "poor",
-      "shed": "excellent",
+      "shed": "good",
       "emergency": "poor",
       "homestead": "poor",
-      "boat": "good"
+      "boat": "fair"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -49679,13 +49671,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/anker-solix-c800x?variant=42290666209420",
     "inStock": false,
     "lastInStockAt": "2025-05-14T12:24:31.000Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "200.00W Solar Array",
-        "specs": "200.00W Solar Array — 200.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -54646,28 +54638,27 @@
     "listedPrice": 649,
     "missingCost": 0,
     "trueCost": 649,
-    "panelWatts": 500,
+    "panelWatts": 0,
     "storageWh": 1440,
     "inverterWatts": 1800,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.45",
-    "costPerW": "$1.30",
+    "costPerW": "N/A",
     "useCases": [
-      "rv",
       "shed",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "fair",
-      "shed": "excellent",
-      "emergency": "fair",
+      "rv": "fair",
+      "cabin": "poor",
+      "shed": "good",
+      "emergency": "poor",
       "homestead": "poor",
-      "boat": "excellent"
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -54681,13 +54672,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-ac180p-portable-power-station?variant=41904213033100",
     "inStock": false,
     "lastInStockAt": "2026-11-09T12:00:45.555Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "500.00W Solar Array",
-        "specs": "500.00W Solar Array — 500.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -88050,27 +88041,24 @@
     "listedPrice": 980,
     "missingCost": 0,
     "trueCost": 980,
-    "panelWatts": 400,
+    "panelWatts": 0,
     "storageWh": 540,
     "inverterWatts": 400,
     "voltage": 24,
     "chemistry": "LiFePO4",
     "costPerWh": "$1.81",
-    "costPerW": "$2.45",
-    "useCases": [
-      "shed",
-      "boat"
-    ],
+    "costPerW": "N/A",
+    "useCases": [],
     "useCaseRatings": {
-      "rv": "fair",
+      "rv": "poor",
       "cabin": "poor",
-      "shed": "excellent",
-      "emergency": "fair",
+      "shed": "fair",
+      "emergency": "poor",
       "homestead": "poor",
-      "boat": "good"
+      "boat": "fair"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -88083,13 +88071,13 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/nue-suncase-605-portable-power-station?variant=44340671348876",
     "inStock": true,
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "400.00W Solar Array",
-        "specs": "400.00W Solar Array — 400.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -97468,30 +97456,28 @@
     "listedPrice": 1049,
     "missingCost": 0,
     "trueCost": 1049,
-    "panelWatts": 2400,
+    "panelWatts": 0,
     "storageWh": 2016,
     "inverterWatts": 2400,
     "voltage": 24,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.52",
-    "costPerW": "$0.44",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "good",
-      "shed": "excellent",
-      "emergency": "good",
-      "homestead": "fair",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "poor",
+      "homestead": "poor",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -97504,13 +97490,13 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/ecoflow-delta-max?variant=41674486349964",
     "inStock": true,
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "2400.00W Solar Array",
-        "specs": "2400.00W Solar Array — 2400.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -116167,7 +116153,7 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-rv5-power-hub-modular-rv-solar-system?variant=44734427332748",
     "inStock": true,
-    "completeness": 71,
+    "completeness": 57,
     "items": [
       {
         "role": "Solar Panels",
@@ -130663,30 +130649,28 @@
     "listedPrice": 1499,
     "missingCost": 0,
     "trueCost": 1499,
-    "panelWatts": 30000,
+    "panelWatts": 0,
     "storageWh": 2765,
     "inverterWatts": 3840,
     "voltage": 12,
     "chemistry": "Unknown",
     "costPerWh": "$0.54",
-    "costPerW": "$0.05",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "good",
-      "shed": "excellent",
-      "emergency": "good",
-      "homestead": "fair",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "fair",
+      "homestead": "poor",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -130700,13 +130684,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-apex-300?variant=44408365842572",
     "inStock": false,
     "lastInStockAt": "2026-11-30T12:00:39.688Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "30000W Solar Array",
-        "specs": "30000W Solar Array — 30000W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -133517,30 +133501,28 @@
     "listedPrice": 1539,
     "missingCost": 0,
     "trueCost": 1539,
-    "panelWatts": 1200,
+    "panelWatts": 0,
     "storageWh": 1843,
     "inverterWatts": 2400,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.84",
-    "costPerW": "$1.28",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "good",
-      "shed": "excellent",
-      "emergency": "good",
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "poor",
       "homestead": "poor",
-      "boat": "excellent"
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -133554,13 +133536,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-ac240p?variant=42792151187596",
     "inStock": false,
     "lastInStockAt": "2026-02-05T02:38:53.000Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "1200.00W Solar Array",
-        "specs": "1200.00W Solar Array — 1200.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -152732,30 +152714,28 @@
     "listedPrice": 1800,
     "missingCost": 0,
     "trueCost": 1800,
-    "panelWatts": 2400,
+    "panelWatts": 0,
     "storageWh": 3072,
     "inverterWatts": 3600,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.59",
-    "costPerW": "$0.75",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "excellent",
-      "shed": "excellent",
-      "emergency": "excellent",
-      "homestead": "fair",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "fair",
+      "homestead": "poor",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -152769,13 +152749,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/anker-solix-f3000-portable-power-station?variant=44220308357260",
     "inStock": false,
     "lastInStockAt": "2026-11-26T18:00:39.132Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "2400.00W Solar Array",
-        "specs": "2400.00W Solar Array — 2400.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -163394,30 +163374,28 @@
     "listedPrice": 1995,
     "missingCost": 0,
     "trueCost": 1995,
-    "panelWatts": 3000,
+    "panelWatts": 0,
     "storageWh": 4500,
     "inverterWatts": 4500,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.44",
-    "costPerW": "$0.67",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "excellent",
-      "shed": "excellent",
-      "emergency": "excellent",
-      "homestead": "fair",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "fair",
+      "homestead": "poor",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -163430,13 +163408,13 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/hysolis-mps-4500-solar-generator?variant=41674279813260",
     "inStock": true,
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "3000.00W Solar Array",
-        "specs": "3000.00W Solar Array — 3000.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -174021,30 +173999,28 @@
     "listedPrice": 2200,
     "missingCost": 0,
     "trueCost": 2200,
-    "panelWatts": 6000,
+    "panelWatts": 0,
     "storageWh": 3840,
     "inverterWatts": 6000,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.57",
-    "costPerW": "$0.37",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "good",
-      "shed": "excellent",
-      "emergency": "good",
-      "homestead": "fair",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "fair",
+      "homestead": "poor",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -174058,13 +174034,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/anker-f3800?variant=41952454869132",
     "inStock": false,
     "lastInStockAt": "2026-10-15T12:00:40.275Z",
-    "completeness": 71,
+    "completeness": 56,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "6000.00W Solar Array",
-        "specs": "6000.00W Solar Array — 6000.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -208597,17 +208573,15 @@
     "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
       "rv": "good",
-      "cabin": "good",
+      "cabin": "fair",
       "shed": "good",
-      "emergency": "good",
-      "homestead": "fair",
+      "emergency": "fair",
+      "homestead": "poor",
       "boat": "good"
     },
     "included": {
@@ -208624,7 +208598,7 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-rv5-power-hub-modular-rv-solar-system?variant=44734427365516",
     "inStock": true,
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
@@ -217318,28 +217292,24 @@
     "listedPrice": 3060,
     "missingCost": 0,
     "trueCost": 3060,
-    "panelWatts": 400,
+    "panelWatts": 0,
     "storageWh": 2560,
     "inverterWatts": 0,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$1.20",
-    "costPerW": "$7.65",
-    "useCases": [
-      "rv",
-      "shed",
-      "boat"
-    ],
+    "costPerW": "N/A",
+    "useCases": [],
     "useCaseRatings": {
-      "rv": "good",
+      "rv": "fair",
       "cabin": "poor",
-      "shed": "good",
-      "emergency": "fair",
+      "shed": "fair",
+      "emergency": "poor",
       "homestead": "poor",
-      "boat": "good"
+      "boat": "fair"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -217352,13 +217322,13 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/nue-suncase-2425-portable-battery-generator?variant=44334075805836",
     "inStock": true,
-    "completeness": 71,
+    "completeness": 56,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "400.00W Solar Array",
-        "specs": "400.00W Solar Array — 400.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -230698,17 +230668,15 @@
     "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
       "rv": "good",
-      "cabin": "good",
+      "cabin": "fair",
       "shed": "good",
-      "emergency": "good",
-      "homestead": "fair",
+      "emergency": "fair",
+      "homestead": "poor",
       "boat": "good"
     },
     "included": {
@@ -230725,7 +230693,7 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/bluetti-rv5-power-hub-modular-rv-solar-system?variant=44734427398284",
     "inStock": true,
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
@@ -238367,31 +238335,28 @@
     "listedPrice": 3995,
     "missingCost": 0,
     "trueCost": 3995,
-    "panelWatts": 3000,
+    "panelWatts": 0,
     "storageWh": 5376,
     "inverterWatts": 5000,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.74",
-    "costPerW": "$1.33",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
-      "homestead",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "excellent",
-      "shed": "excellent",
-      "emergency": "excellent",
-      "homestead": "good",
-      "boat": "excellent"
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "fair",
+      "homestead": "poor",
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -238405,13 +238370,13 @@
     "sourceUrl": "https://shopsolarkits.com/products/hysolis-apollo-5k?variant=41674292789388",
     "inStock": false,
     "lastInStockAt": "2026-04-27T12:00:26.378Z",
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "3000.00W Solar Array",
-        "specs": "3000.00W Solar Array — 3000.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
@@ -243232,30 +243197,28 @@
     "listedPrice": 4560,
     "missingCost": 0,
     "trueCost": 4560,
-    "panelWatts": 240,
+    "panelWatts": 0,
     "storageWh": 5120,
     "inverterWatts": 3600,
     "voltage": 48,
     "chemistry": "LiFePO4",
     "costPerWh": "$0.89",
-    "costPerW": "$19.00",
+    "costPerW": "N/A",
     "useCases": [
       "rv",
-      "cabin",
       "shed",
-      "emergency",
       "boat"
     ],
     "useCaseRatings": {
-      "rv": "excellent",
-      "cabin": "good",
-      "shed": "excellent",
-      "emergency": "good",
+      "rv": "good",
+      "cabin": "fair",
+      "shed": "good",
+      "emergency": "fair",
       "homestead": "poor",
-      "boat": "excellent"
+      "boat": "good"
     },
     "included": {
-      "panels": true,
+      "panels": false,
       "battery": true,
       "inverter": true,
       "controller": true,
@@ -243268,13 +243231,13 @@
     "retailerSlug": "shop-solar-kits",
     "sourceUrl": "https://shopsolarkits.com/products/nue-suncase-3651-solar-generator?variant=44337746575500",
     "inStock": true,
-    "completeness": 86,
+    "completeness": 71,
     "items": [
       {
         "role": "Solar Panels",
-        "isIncluded": true,
-        "name": "240.00W Solar Array",
-        "specs": "240.00W Solar Array — 240.00W total capacity",
+        "isIncluded": false,
+        "name": "Not included",
+        "specs": "",
         "quantity": 1
       },
       {
